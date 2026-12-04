@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WPS Welcome Manager 2.0.17</title><style>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WPS Welcome Manager 2.0.18</title><style>
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Light.otf") format("opentype");font-weight:300;font-display:swap}
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Regular.otf") format("opentype");font-weight:400;font-display:swap}
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Medium.otf") format("opentype");font-weight:500;font-display:swap}
@@ -41,7 +41,7 @@
 .screen.dash.image-split .screen-inner{background:none}.screen.dash.image-split .media-shade{display:block;background:linear-gradient(90deg,#09283ef5,#09283e88)}
 .image-edit-preview{aspect-ratio:16/9;border-radius:10px;overflow:hidden;position:relative;background:#09283e;margin:8px 0 4px;color:white}.image-edit-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.image-edit-preview .shade{position:absolute;inset:0}.image-edit-preview .copy{position:absolute;left:6%;bottom:14%;right:6%;font-size:clamp(12px,2.5vw,22px);font-weight:500;text-shadow:0 1px 5px #0006}.image-edit-preview .copy small{display:block;font-size:.55em;font-weight:400;margin-top:6px}.image-edit-preview.preview-side .shade{background:linear-gradient(90deg,#09283ef5,#09283eaa 45%,transparent 90%)}.image-edit-preview.preview-panel .copy{background:#09283ee8;padding:15px;border-radius:8px;right:25%}.image-edit-preview.preview-bottom .shade{background:linear-gradient(0deg,#09283ef0,transparent 55%)}.image-edit-preview.preview-split img{left:43%;width:57%}.image-edit-preview.preview-split .shade{background:linear-gradient(90deg,#09283e 43%,transparent 43%)}.image-edit-preview.preview-split .copy{right:60%}
 
-/* v2.0.17: new light/dark reception tiles */
+/* v2.0.18: new light/dark reception tiles */
 .screen.tiles{background:#edf4f5;color:#19384a}.screen.tiles:before,.screen.tiles:after{opacity:.20}
 .screen.tiles.dark{background:#09283e;color:#f4fbfc}.screen.tiles.dark:before,.screen.tiles.dark:after{opacity:.65}
 .screen.tiles .screen-inner{padding:3.6vh 4.2vw;display:block}
@@ -88,7 +88,7 @@
 .screen:not(.light) .rail-clock{color:#fff}
 @media(max-width:850px){.tile-grid{gap:1vw}.tile-feature-copy{padding:1.4vw}.tile-weather{padding:1.2vw}}
 
-/* v2.0.17 – one-line greeting and integrated weather clock */
+/* v2.0.18 – one-line greeting and integrated weather clock */
 .screen.tiles .tile-header{gap:2.2vw}
 .screen.tiles .tile-greeting{min-width:0;display:flex;align-items:center}
 .screen.tiles .tile-greeting h1{font-size:clamp(22px,2.65vw,60px);font-weight:300;line-height:1.14;letter-spacing:-.025em;white-space:nowrap}
@@ -102,7 +102,7 @@
 .screen.tiles .tile-weather-desc{font-size:clamp(13px,1.15vw,26px)}
 @media(max-width:1050px){.screen.tiles .tile-greeting h1{font-size:2.5vw}.screen.tiles .tile-weather .rail-clock{width:9vw;height:9vw}}
 
-/* v2.0.17: high-contrast welcome pages and compact weather details */
+/* v2.0.18: high-contrast welcome pages and compact weather details */
 .screen.welcome-clean.light{background:#f7fafb!important;color:#12334b!important}
 .screen.welcome-clean.light:before,.screen.welcome-clean.light:after{display:none!important}
 .screen.welcome-clean.light .screen-inner{background:linear-gradient(110deg,#ffffff 0%,#ffffff 68%,#f1f7f8 100%);color:#12334b}
@@ -136,7 +136,7 @@
 .screen.welcome-clean.light .progress{display:none!important}
 .screen.welcome-clean.light.screen-fade{animation:none!important}
 
-/* v2.0.17 – balanced editorial event typography */
+/* v2.0.18 – balanced editorial event typography */
 .screen.welcome-clean.light .screen-inner{padding:6.2vh 5.2vw 4.8vh!important}
 .screen.welcome-clean.light .screen-top{align-items:center}
 .screen.welcome-clean.light .screen-logo{height:10vh;max-height:115px}
@@ -148,10 +148,10 @@
 .screen.welcome-clean.light .event-room{font-size:clamp(19px,1.8vw,34px);font-weight:500!important;margin-top:3.2vh;color:#12334b!important;text-shadow:none!important}
 .screen.welcome-clean.light .screen-bottom{padding-top:1.6vh;font-size:clamp(13px,1.05vw,21px)}
 .screen.welcome-clean.light .screen-content *{filter:none!important}
-/* v2.0.17: Respect editorial line breaks in event headlines. */
+/* v2.0.18: Respect editorial line breaks in event headlines. */
 .screen.welcome-clean #eventFitTitle{white-space:pre-line;hyphens:none;word-break:normal;overflow-wrap:normal;max-width:100%;}
 
-/* v2.0.17: QR gets its own column, never overlays the headline. */
+/* v2.0.18: QR gets its own column, never overlays the headline. */
 .tile-feature-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1.7vw;justify-content:initial;min-height:0}
 .tile-feature-text{min-width:0;display:flex;flex-direction:column;gap:.7vw}
 .tile-feature h2{font-size:clamp(23px,2.35vw,52px);line-height:1.12;font-weight:400;overflow-wrap:normal;word-break:normal;hyphens:none;white-space:normal}
@@ -164,7 +164,7 @@
 .screen-qr .tile-qr-label{font-size:clamp(12px,1vw,19px)}
 .tile-feature-text h2{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none}
 
-/* v2.0.17 – single editorial split for fullscreen content; event welcomes untouched */
+/* v2.0.18 – single editorial split for fullscreen content; event welcomes untouched */
 .screen.editorial-full{background:#fff!important;color:#101828!important;animation:none!important}
 .screen.editorial-full .editorial-wrap{height:100%;width:100%;display:grid;grid-template-columns:45% 55%;overflow:hidden}
 .screen.editorial-full .editorial-left{background:#fff;display:flex;flex-direction:column;min-width:0;min-height:0;padding:4.2vh 3.2vw 3.4vh 4vw;box-sizing:border-box}
@@ -200,7 +200,7 @@
 @keyframes wps-exit{from{opacity:1}to{opacity:0}}
 @media(prefers-reduced-motion:reduce){#screenRoot>.screen.wps-enter,#screenRoot>.screen.wps-exit{animation:none!important}}
 
-/* v2.0.17 – GPU-friendly Ken-Burns-Zoom. Only the photo layer moves. */
+/* v2.0.18 – GPU-friendly Ken-Burns-Zoom. Only the photo layer moves. */
 @keyframes wpsPhotoZoom {
   from { transform: translate3d(0,0,0) scale3d(1,1,1); }
   to   { transform: translate3d(0,0,0) scale3d(1.04,1.04,1); }
@@ -224,7 +224,7 @@
   .screen > .screen-media:is(img) { animation: none; will-change: auto; }
 }
 
-/* v2.0.17: subtle weather-icon motion, with reduced-motion support. */
+/* v2.0.18: subtle weather-icon motion, with reduced-motion support. */
 .wps-weather-animated{display:inline-block;transform-origin:center center;will-change:transform;animation:wps-weather-bob 5s ease-in-out infinite}
 .wps-weather-sun{animation:wps-weather-sun 10s ease-in-out infinite}
 .wps-weather-cloud{animation:wps-weather-drift 6s ease-in-out infinite}
@@ -238,23 +238,23 @@
 @keyframes wps-weather-storm{0%,85%,100%{transform:translateY(0)}90%{transform:translateY(-3px)}95%{transform:translateY(2px)}}
 @media(prefers-reduced-motion:reduce){.wps-weather-animated{animation:none!important}}
 
-/* v2.0.17: independent crossfade of dashboard feature cards. */
+/* v2.0.18: independent crossfade of dashboard feature cards. */
 .screen.tiles .tile-grid{position:relative}
 .screen.tiles .tile-feature.wps-tile-leaving{pointer-events:none;animation:wps-tile-fade-out var(--wps-transition,1.2s) ease-in-out both!important}
 .screen.tiles .tile-feature.wps-tile-arriving{position:absolute;z-index:2;box-sizing:border-box;animation:wps-tile-fade-in var(--wps-transition,1.2s) ease-in-out both!important}
 @keyframes wps-tile-fade-in{from{opacity:0}to{opacity:1}}
 @keyframes wps-tile-fade-out{from{opacity:1}to{opacity:0}}
 @media(prefers-reduced-motion:reduce){.screen.tiles .tile-feature.wps-tile-leaving,.screen.tiles .tile-feature.wps-tile-arriving{animation:none!important}}
-/* v2.0.17: personal guest welcome gets a more prominent name; other welcome types unchanged. */
+/* v2.0.18: personal guest welcome gets a more prominent name; other welcome types unchanged. */
 .screen.welcome-clean.welcome-visit .screen-content{max-width:90%!important}
 .screen.welcome-clean.welcome-visit .screen-title{font-size:clamp(32px,4.6vw,88px);line-height:1.13}
 
-/* v2.0.17: klarer Fokus in der Eingabemaske */
+/* v2.0.18: klarer Fokus in der Eingabemaske */
 .wps-advanced{border:1px solid #dce5e8;border-radius:10px;padding:13px 16px;background:#fafcfd;width:100%}
 .wps-advanced summary{cursor:pointer;font-weight:650;color:#173a4c;list-style:revert}
 .wps-advanced[open] summary{margin-bottom:6px}
 #modalContent form .toolbar{margin-top:22px}
-/* v2.0.17 – Tageszeitbegrüßung rechtsbündig im Kopfbereich */
+/* v2.0.18 – Tageszeitbegrüßung rechtsbündig im Kopfbereich */
 .screen.tiles .tile-greeting{justify-content:flex-end;text-align:right}
 .screen.tiles .tile-greeting h1{text-align:right;max-width:100%}
 
@@ -269,7 +269,7 @@
 .agenda-pages{margin-top:1.5vh;color:#73818e;font-size:clamp(11px,.85vw,18px)}
 .agenda-edit-row{display:grid;grid-template-columns:115px minmax(0,1fr) auto;gap:8px;margin:8px 0}.agenda-edit-row input{min-width:0}.agenda-editor{border-top:1px solid #dfe7eb;padding-top:15px}
 
-/* v2.0.17 – WPS Live-Agenda im Stil einer Haltestellenanzeige */
+/* v2.0.18 – WPS Live-Agenda im Stil einer Haltestellenanzeige */
 .agenda-panel{justify-content:center;padding:6vh 3.8vw 6vh 3.5vw}
 .agenda-live-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:3vh}
 .agenda-heading{margin:0}
@@ -297,7 +297,7 @@
 @media(prefers-reduced-motion:reduce){.agenda-live-dot:after{animation:none}}
 
 
-/* v2.0.17 – subtle one-sided depth at the editorial split boundary.
+/* v2.0.18 – subtle one-sided depth at the editorial split boundary.
    Right-hand overlay works for agenda, photos and other editorial fullscreen content. */
 .screen.editorial-full .editorial-right::after,
 .screen.editorial-full.agenda-full .agenda-panel::before{
@@ -316,7 +316,7 @@
 .screen.editorial-full.agenda-full .agenda-panel{position:relative;isolation:isolate}
 .screen.editorial-full.agenda-full .agenda-panel::before{display:block}
 
-/* v2.0.17 – dezente Kacheltiefe, nur CSS; Editorial-Trennschatten unverändert. */
+/* v2.0.18 – dezente Kacheltiefe, nur CSS; Editorial-Trennschatten unverändert. */
 .screen.tiles .tile {
   box-shadow: 0 5px 12px rgba(10,39,53,.065), 0 16px 38px rgba(10,39,53,.11);
 }
@@ -324,14 +324,14 @@
   box-shadow: 0 6px 16px rgba(0,8,17,.19), 0 18px 42px rgba(0,8,17,.26);
 }
 
-/* v2.0.17 – ausschließlich Verwaltungsmaske, keine Änderung der Bildschirmdarstellung */
+/* v2.0.18 – ausschließlich Verwaltungsmaske, keine Änderung der Bildschirmdarstellung */
 .wps-welcome-form .wps-form-section{margin:10px 0 0;padding-top:12px;border-top:1px solid #dce7eb;color:#15394c;font-size:1.05rem}
 .wps-welcome-form #agendaSettings{padding:14px 16px;background:#f1f7f8;border:1px solid #dce9ec;border-radius:12px}
 .wps-welcome-form #agendaEditor[hidden]{display:none!important}
 .wps-welcome-form .wps-summary{padding:13px 16px;background:#e8f5f5;border:1px solid #d0e9e9;border-radius:10px;color:#164657}
 .wps-welcome-form .toggle{font-weight:600}
 
-/* v2.0.17: sichtbarer Wechsel zwischen Empfang und Verwaltung */
+/* v2.0.18: sichtbarer Wechsel zwischen Empfang und Verwaltung */
 .side .version{padding:0 12px 12px}
 .side .mode-switch{display:flex;align-items:center;gap:10px;padding:12px 13px;margin-bottom:10px;border-radius:12px;background:#1b566b;color:#fff;text-decoration:none;font-weight:700;font-size:13px;line-height:1.3;border:1px solid #39798b;box-shadow:0 5px 16px #041c2a36;transition:background .15s,transform .15s,box-shadow .15s}
 .side .mode-switch:hover,.side .mode-switch:focus-visible{background:#23758b;transform:translateY(-1px);box-shadow:0 8px 18px #041c2a50}
@@ -339,7 +339,7 @@
 .side .mode-switch-arrow{margin-left:auto;font-size:18px}
 .side .mode-version{font-size:11px;opacity:.8;line-height:1.5}
 
-/* v2.0.17 – Login-Komfort und Anzeige des angemeldeten Kontos; Display unverändert. */
+/* v2.0.18 – Login-Komfort und Anzeige des angemeldeten Kontos; Display unverändert. */
 .wps-password-wrap{position:relative}
 .wps-password-wrap input{padding-right:50px}
 .wps-password-eye{position:absolute;right:5px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:40px;height:38px;padding:0;background:transparent;color:#526e7c;border-radius:7px}
@@ -350,7 +350,7 @@
 .wps-current-user-dot{width:8px;height:8px;flex:none;background:#119c9e;border-radius:50%}
 @media(max-width:1100px){.wps-current-user{max-width:100%;order:-1}}
 
-/* v2.0.17: LG webOS compatibility; other browsers retain original layout. */
+/* v2.0.18: LG webOS compatibility; other browsers retain original layout. */
 html.wps-lg .screen.tiles .screen-inner{height:100%;box-sizing:border-box;}
 html.wps-lg .screen.tiles .tile-header{height:17%;min-height:0;}
 html.wps-lg .screen.tiles .tile-grid{height:79%;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);grid-template-columns:minmax(0,1.55fr) minmax(0,.92fr);}
@@ -364,7 +364,7 @@ html.wps-lg .screen.tiles .tile-date{flex:0 0 auto;margin-right:1vw;}
 html.wps-lg .screen.tiles .tile-event > div:last-child{min-width:0;}
 html.wps-lg .screen.tiles .tile-weather{min-height:0;overflow:hidden;}
 html.wps-lg .screen.tiles .tile-footer{bottom:1.3vh;}
-/* v2.0.17: four appointments with breathing room at the bottom.
+/* v2.0.18: four appointments with breathing room at the bottom.
    Compact the heading and row padding rather than shrinking type or cards. */
 html.wps-lg .screen.tiles .tile-events{padding-top:1.15vw;padding-bottom:1.15vw;box-sizing:border-box;}
 html.wps-lg .screen.tiles .tile-events h2{margin-bottom:.65vw;}
@@ -373,7 +373,7 @@ html.wps-lg .screen.tiles .tile-event{padding:.48vw 0;}
 html.wps-lg .screen.tiles:before,html.wps-lg .screen.tiles:after{animation:none!important;filter:none!important;}
 html.wps-lg .screen.tiles .tile-photo img{will-change:auto;backface-visibility:visible;-webkit-backface-visibility:visible;}
 
-/* v2.0.17: Flexbox-gap fallback for older LG webOS; display-only. */
+/* v2.0.18: Flexbox-gap fallback for older LG webOS; display-only. */
 html.wps-lg .screen.tiles .tile-events{gap:0;}
 html.wps-lg .screen.tiles .tile-events h2{margin:0 0 1.1vw 0;flex-shrink:0;}
 html.wps-lg .screen.tiles .tile-event{gap:0;padding:.7vw 0;flex-shrink:0;}
@@ -399,7 +399,7 @@ html.wps-lg .screen.editorial-full .editorial-main > * + *{margin-top:2vh;}
 html.wps-lg .screen.editorial-full .editorial-top{gap:0;}
 html.wps-lg .screen.editorial-full .editorial-bottom{gap:0;}
 
-/* v2.0.17: LG webOS fullscreen welcome geometry.
+/* v2.0.18: LG webOS fullscreen welcome geometry.
    Older webOS Chromium may collapse flex:1 inside an absolute inset container.
    Explicit bounds keep the header, centered welcome copy and footer independent
    of flex sizing; tile dashboard and agenda are intentionally untouched. */
@@ -429,8 +429,8 @@ html.wps-lg .screen.welcome-clean .screen-bottom{
 html.wps-lg .screen.welcome-clean .screen-subtitle{margin-top:3vh;}
 html.wps-lg .screen.welcome-clean .event-room{margin-top:3.2vh;}
 
-/* Verwaltung 2.0.17 */
-.admin-group217{margin-top:20px;border-top:1px solid #dce7eb;padding-top:12px}.admin-group217 h3,.admin-group217 summary{font-size:17px;font-weight:700;margin:0 0 8px;color:#143146}.admin-group217 summary{cursor:pointer;padding:10px;background:#edf3f5;border-radius:8px}.admin-status217{display:inline-block;margin-top:6px;border-radius:20px;padding:3px 9px;font-size:12px;background:#e4f2ee;color:#17634c}.admin-status217.off{background:#edf0f2;color:#64727a}.admin-search217{margin-top:16px;width:100%;max-width:480px}.admin-group217 .item[hidden]{display:none!important}.admin-dashgrid217{display:grid;grid-template-columns:1fr 1fr;gap:24px}.admin-preview217{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#143146}.admin-dashboard217{margin-bottom:18px}.modal .toolbar{position:sticky;bottom:0;background:white;padding:12px 0;z-index:2}@media(max-width:850px){.admin-dashgrid217{grid-template-columns:1fr}}
+/* Verwaltung 2.0.18 */
+.admin-group217{margin-top:20px;border-top:1px solid #dce7eb;padding-top:12px}.admin-group217 h3,.admin-group217 summary{font-size:17px;font-weight:700;margin:0 0 8px;color:#143146}.admin-group217 summary{cursor:pointer;padding:10px;background:#edf3f5;border-radius:8px}.admin-status217{display:inline-block;margin-top:6px;border-radius:20px;padding:3px 9px;font-size:12px;background:#e4f2ee;color:#17634c}.admin-status217.off{background:#edf0f2;color:#64727a}.admin-search217{margin-top:16px;width:100%;max-width:480px}.admin-group217 .item[hidden]{display:none!important}.admin-dashgrid217{display:grid;grid-template-columns:1fr 1fr;gap:24px}.admin-dashgrid217>div{min-width:0}.admin-preview-frame218{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#143146}.admin-preview217{position:absolute;top:0;left:0;width:1920px;height:1080px;border:0;transform-origin:top left;display:block}.program-block218{border:1px solid #dce6eb;border-radius:12px;overflow:hidden;margin-top:22px}.program-head218{background:#edf4f6;padding:15px 18px;border-bottom:1px solid #dce6eb}.program-head218 h3{margin:0;font-size:17px;color:#143146}.program-head218 p{margin:6px 0 0}.program-body218{padding:0 18px}.program-body218>p{padding:15px 0;margin:0}.program-body218 .item:last-child{border-bottom:0}.admin-dashboard217{margin-bottom:18px}.modal .toolbar{position:sticky;bottom:0;background:white;padding:12px 0;z-index:2}@media(max-width:850px){.admin-dashgrid217{grid-template-columns:1fr}}
 </style></head><body><div id="app"></div><div id="modal" class="modal-back"><div class="modal" id="modalContent"></div></div><div id="toast" class="toast"></div><script>
 (function(){
  var ua=navigator.userAgent||'';
@@ -442,7 +442,7 @@ html.wps-lg .screen.welcome-clean .event-room{margin-top:3.2vh;}
 (function(){
  var log=[];
  function box(){var el=document.getElementById('wps-diagnostic');if(!el){el=document.createElement('div');el.id='wps-diagnostic';el.style.cssText='position:fixed;z-index:2147483647;left:2%;top:2%;width:96%;max-height:95%;overflow:auto;background:#fff;color:#102d42;padding:25px;font:22px/1.4 Arial,sans-serif;border:5px solid #e08d24;box-sizing:border-box';document.body.appendChild(el)}return el}
- function show(){var err=log.some(function(x){return /FEHLER|ERROR|weiß/i.test(x)});if(!err&&!/(?:[?&])diag=1(?:&|$)/.test(location.search))return;var el=box();el.textContent='WPS LG-DIAGNOSE 2.0.17 – '+log.join(' | ')}
+ function show(){var err=log.some(function(x){return /FEHLER|ERROR|weiß/i.test(x)});if(!err&&!/(?:[?&])diag=1(?:&|$)/.test(location.search))return;var el=box();el.textContent='WPS LG-DIAGNOSE 2.0.18 – '+log.join(' | ')}
  window.wpsDiag=function(m){log.push(String(m));show()};
  window.onerror=function(msg,url,line,col,error){window.wpsDiag('JS-FEHLER: '+msg+' (Zeile '+line+', Spalte '+col+')');return false};
  window.onunhandledrejection=function(e){window.wpsDiag('PROMISE-FEHLER: '+(e.reason&&e.reason.message||e.reason||'unbekannt'))};
@@ -479,7 +479,7 @@ const $ = s => document.querySelector(s);
 const escapeHtml = s => String(s !== null && s !== void 0 ? s : '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const uid = () => Math.random().toString(36).slice(2, 11);
 const isoDay = d => { let x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
-// WPS 2.0.17: Supabase UTC time is authoritative; Berlin DST is computed from UTC.
+// WPS 2.0.18: Supabase UTC time is authoritative; Berlin DST is computed from UTC.
 // No dependence on the LG device clock or its configured time zone for event decisions.
 let wpsServerEpoch = null;
 let wpsLocalAnchor = 0;
@@ -610,7 +610,7 @@ function save() {
     saveQueue = saveQueue.then(async () => { data = next; await persist(); refresh(); toast('In Supabase gespeichert'); }).catch(err => { console.error(err); alert('Speichern fehlgeschlagen: ' + err.message + '\nBitte die Seite nicht schließen und erneut versuchen.'); });
     return saveQueue;
 }
-// v2.0.17: A hung network request must not block subsequent display updates.
+// v2.0.18: A hung network request must not block subsequent display updates.
 let displayLoadPending = false;
 async function loadDisplay() {
     var _a;
@@ -813,7 +813,7 @@ function renderProgramOverview() {
     const welcomes = data.welcomes.filter(w => w.enabled && w.fullscreen !== false).sort((a, b) => (a.date + ' ' + a.start).localeCompare(b.date + ' ' + b.start));
     const scheduled = welcomes.length ? welcomes.map(w => `<div class="item"><div><strong>${esc(w.title)}</strong><div class="muted">${esc(formatDate(w.date))} · ${esc(w.start || '09:00')} Uhr · ${esc(w.type || 'Begrüßung')} · Vorrang während des eingestellten Begrüßungszeitfensters</div></div></div>`).join('') : '<p class="muted">Keine aktiven zeitgesteuerten Begrüßungen.</p>';
     const override = data.override && data.override.until > wpsAuthoritativeEpoch() ? `<div class="help"><strong>Sofortmitteilung aktiv:</strong> ${esc(((_a = data.override.item) === null || _a === void 0 ? void 0 : _a.title) || 'Mitteilung')} (hat Vorrang).</div>` : '';
-    return `<div class="card"><h2>Bildschirmprogramm</h2><p class="muted">Vorschau der regulären Rotation ab dem Öffnen der Bildschirmansicht. Vollbildbeiträge wechseln sich mit jeweils ${n} Dashboard-Beiträgen ab. Die Reihenfolge wiederholt sich.</p>${override}<div class="toolbar"><button class="secondary" id="previewDisplay">↗ Live-Vorschau öffnen</button></div>${rows.join('')}<h3>Zeitgesteuerte Begrüßungen</h3><p class="muted">Diese Begrüßungen unterbrechen bei Bedarf die reguläre Rotation und sind deshalb nicht als feste Programmposition aufgeführt.</p>${scheduled}<h3>Veranstaltungsagenden</h3>${agendas || '<p class="muted">Keine aktiven Agenden geplant.</p>'}</div>`;
+    return `<div class="card"><h2>Bildschirmprogramm</h2><p class="muted">Vorschau der regulären Rotation ab dem Öffnen der Bildschirmansicht. Vollbildbeiträge wechseln sich mit jeweils ${n} Dashboard-Beiträgen ab. Die Reihenfolge wiederholt sich.</p>${override}<div class="toolbar"><button class="secondary" id="previewDisplay">↗ Live-Vorschau öffnen</button></div><section class="program-block218"><header class="program-head218"><h3>01 · Reguläre Bildschirmrotation</h3><p class="muted">Reihenfolge der Vollbild- und Dashboard-Beiträge</p></header><div class="program-body218">${rows.join('')}</div></section><section class="program-block218"><header class="program-head218"><h3>02 · Zeitgesteuerte Begrüßungen</h3><p class="muted">Diese Begrüßungen unterbrechen bei Bedarf die reguläre Rotation und sind deshalb nicht als feste Programmposition aufgeführt.</p></header><div class="program-body218">${scheduled}</div></section><section class="program-block218"><header class="program-head218"><h3>03 · Veranstaltungsagenden</h3><p class="muted">Geplante Agenda-Anzeigen</p></header><div class="program-body218">${agendas || '<p class="muted">Keine aktiven Agenden geplant.</p>'}</div></section></div>`;
 }
 function nav(id, label) { return `<button class="nav ${id === 'overview' ? 'active' : ''}" data-tab="${id}">${label}</button>`; }
 ;
@@ -850,12 +850,17 @@ function enhanceAdmin217(){
  const overview=$('#overview');const panel=document.createElement('div');panel.className='card admin-dashboard217';
  const current=data.override&&data.override.until>wpsAuthoritativeEpoch();
  const todays=data.welcomes.filter(w=>w.enabled&&w.date===day).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
- panel.innerHTML=`<div class="row"><div><h2>Heute am Empfang</h2><p class="muted">${esc(formatDate(day))} · ${current?'Sofortmitteilung aktiv':'Automatikbetrieb'}</p></div><div class="actions"><button id="dashNew217">+ Neuer Termin</button><button class="secondary" id="dashContent217">+ Neuer Inhalt</button></div></div><div class="admin-dashgrid217"><div><h3>Heutige Termine</h3>${todays.map(w=>`<div class="item"><div><strong>${esc(w.title)}</strong><div class="muted">${esc(w.start)} · ${esc(w.room||'')}</div></div></div>`).join('')||'<p class="muted">Heute keine Termine geplant.</p>'}</div><div><h3>Bildschirmvorschau</h3><iframe title="Live-Vorschau (eigene Browserinstanz)" loading="lazy" src="${esc(location.pathname)}?display=1&lg=1" class="admin-preview217"></iframe><p class="muted">Simulation der aktuellen Rotation, kein Livebild des LG.</p></div></div>`;
- overview.insertBefore(panel,overview.firstChild);$('#dashNew217').onclick=()=>welcomeForm();$('#dashContent217').onclick=()=>contentForm();
+ panel.innerHTML=`<div class="row"><div><h2>Heute am Empfang</h2><p class="muted">${esc(formatDate(day))} · ${current?'Sofortmitteilung aktiv':'Automatikbetrieb'}</p></div><div class="actions"><button id="dashNew217">+ Neuer Termin</button><button class="secondary" id="dashContent217">+ Neuer Inhalt</button></div></div><div class="admin-dashgrid217"><div><h3>Heutige Termine</h3>${todays.map(w=>`<div class="item"><div><strong>${esc(w.title)}</strong><div class="muted">${esc(w.start)} · ${esc(w.room||'')}</div></div></div>`).join('')||'<p class="muted">Heute keine Termine geplant.</p>'}</div><div><h3>Bildschirmvorschau</h3><div class="admin-preview-frame218"><iframe title="Live-Vorschau (eigene Browserinstanz)" loading="lazy" src="${esc(location.pathname)}?display=1&lg=1" class="admin-preview217"></iframe></div><p class="muted">Simulation der aktuellen Rotation, kein Livebild des LG.</p></div></div>`;
+ overview.insertBefore(panel,overview.firstChild);
+ const frame=panel.querySelector('.admin-preview-frame218'), preview=frame.querySelector('iframe');
+ const fitPreview=()=>{if(frame.clientWidth>0)preview.style.transform='scale('+(frame.clientWidth/1920)+')';};
+ fitPreview();
+ if(typeof ResizeObserver!=='undefined'){if(window.wpsPreviewObserver218)window.wpsPreviewObserver218.disconnect();window.wpsPreviewObserver218=new ResizeObserver(fitPreview);window.wpsPreviewObserver218.observe(frame);}else{if(window.wpsPreviewFit218)window.removeEventListener('resize',window.wpsPreviewFit218);window.wpsPreviewFit218=fitPreview;window.addEventListener('resize',fitPreview);}
+$('#dashNew217').onclick=()=>welcomeForm();$('#dashContent217').onclick=()=>contentForm();
 }
 const adminArchive217={};
 
-function admin() { var _a; document.body.className = ''; const receptionMode = !new URLSearchParams(location.search).has('admin'); $('#app').innerHTML = `<div class="shell"><aside class="side"><img src="assets/logo-dark.svg" alt="WPS"><div style="font-weight:700;padding:0 12px 15px">Welcome Manager <small style="color:#9dc4d0">2.0.17</small></div>${receptionMode ? nav('welcomes', 'Begrüßungen') : nav('overview', 'Dashboard') + nav('welcomes', 'Termine & Begrüßungen') + nav('contents', 'Inhalte & Medien') + nav('program', 'Display-Steuerung') + nav('settings', 'Einstellungen')}<div class="version">${receptionMode ? '<a class="mode-switch" href="?admin=1"><span class="mode-switch-icon">⚙</span><span>Zur Verwaltung</span><span class="mode-switch-arrow">→</span></a>' : '<a class="mode-switch" href="?reception=1"><span class="mode-switch-icon">⌂</span><span>Zur Empfangsansicht</span><span class="mode-switch-arrow">→</span></a>'}<div class="mode-version">Supabase verbunden · v2.0.17</div></div></aside><main class="main"><header class="head"><div><h1>WPS Welcome Manager</h1><div class="sub">${receptionMode ? 'Empfang · Begrüßungen einfach verwalten' : 'Digitaler Empfang · Produktivversion 2.0.17'}</div></div><div class="actions"><span class="wps-current-user" title="Aktuell angemeldetes Benutzerkonto"><span class="wps-current-user-dot" aria-hidden="true"></span><span>Angemeldet als <strong>${escapeHtml(((_a = session === null || session === void 0 ? void 0 : session.user) === null || _a === void 0 ? void 0 : _a.email) || 'WPS-Benutzer')}</strong></span></span><button class="secondary" id="changePassword">Passwort ändern</button><button class="secondary" id="logout">Abmelden</button><button class="secondary" id="openDisplay">↗ Bildschirmansicht öffnen</button><button id="addWelcomeTop">${receptionMode ? '+ Neue Begrüßung' : '+ Neuer Termin'}</button></div></header><section class="section active" id="overview"></section><section class="section" id="welcomes"></section><section class="section" id="contents"></section><section class="section" id="program"></section><section class="section" id="settings"></section></main></div>`; document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.tab)); $('#changePassword').onclick = changePasswordDialog; $('#logout').onclick = () => { session = null; localStorage.removeItem(SESSION_KEY); loginScreen(); }; $('#openDisplay').onclick = () => window.open(location.pathname + '?display=1', '_blank'); $('#addWelcomeTop').onclick = () => welcomeForm(); refresh(); if (receptionMode)
+function admin() { var _a; document.body.className = ''; const receptionMode = !new URLSearchParams(location.search).has('admin'); $('#app').innerHTML = `<div class="shell"><aside class="side"><img src="assets/logo-dark.svg" alt="WPS"><div style="font-weight:700;padding:0 12px 15px">Welcome Manager <small style="color:#9dc4d0">2.0.18</small></div>${receptionMode ? nav('welcomes', 'Begrüßungen') : nav('overview', 'Dashboard') + nav('welcomes', 'Termine & Begrüßungen') + nav('contents', 'Inhalte & Medien') + nav('program', 'Display-Steuerung') + nav('settings', 'Einstellungen')}<div class="version">${receptionMode ? '<a class="mode-switch" href="?admin=1"><span class="mode-switch-icon">⚙</span><span>Zur Verwaltung</span><span class="mode-switch-arrow">→</span></a>' : '<a class="mode-switch" href="?reception=1"><span class="mode-switch-icon">⌂</span><span>Zur Empfangsansicht</span><span class="mode-switch-arrow">→</span></a>'}<div class="mode-version">Supabase verbunden · v2.0.18</div></div></aside><main class="main"><header class="head"><div><h1>WPS Welcome Manager</h1><div class="sub">${receptionMode ? 'Empfang · Begrüßungen einfach verwalten' : 'Digitaler Empfang · Produktivversion 2.0.18'}</div></div><div class="actions"><span class="wps-current-user" title="Aktuell angemeldetes Benutzerkonto"><span class="wps-current-user-dot" aria-hidden="true"></span><span>Angemeldet als <strong>${escapeHtml(((_a = session === null || session === void 0 ? void 0 : session.user) === null || _a === void 0 ? void 0 : _a.email) || 'WPS-Benutzer')}</strong></span></span><button class="secondary" id="changePassword">Passwort ändern</button><button class="secondary" id="logout">Abmelden</button><button class="secondary" id="openDisplay">↗ Bildschirmansicht öffnen</button><button id="addWelcomeTop">${receptionMode ? '+ Neue Begrüßung' : '+ Neuer Termin'}</button></div></header><section class="section active" id="overview"></section><section class="section" id="welcomes"></section><section class="section" id="contents"></section><section class="section" id="program"></section><section class="section" id="settings"></section></main></div>`; document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.tab)); $('#changePassword').onclick = changePasswordDialog; $('#logout').onclick = () => { session = null; localStorage.removeItem(SESSION_KEY); loginScreen(); }; $('#openDisplay').onclick = () => window.open(location.pathname + '?display=1', '_blank'); $('#addWelcomeTop').onclick = () => welcomeForm(); refresh(); if (receptionMode)
     switchTab('welcomes'); }
 ;
 function switchTab(tab) { document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab)); document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === tab)); }
