@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WPS Welcome Manager 2.2.1</title><style>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WPS Welcome Manager 2.4.0</title><style>
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Light.otf") format("opentype");font-weight:300;font-display:swap}
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Regular.otf") format("opentype");font-weight:400;font-display:swap}
 @font-face{font-family:Gilroy;src:url("fonts/Gilroy-Medium.otf") format("opentype");font-weight:500;font-display:swap}
@@ -41,7 +41,7 @@
 .screen.dash.image-split .screen-inner{background:none}.screen.dash.image-split .media-shade{display:block;background:linear-gradient(90deg,#09283ef5,#09283e88)}
 .image-edit-preview{aspect-ratio:16/9;border-radius:10px;overflow:hidden;position:relative;background:#09283e;margin:8px 0 4px;color:white}.image-edit-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.image-edit-preview .shade{position:absolute;inset:0}.image-edit-preview .copy{position:absolute;left:6%;bottom:14%;right:6%;font-size:clamp(12px,2.5vw,22px);font-weight:500;text-shadow:0 1px 5px #0006}.image-edit-preview .copy small{display:block;font-size:.55em;font-weight:400;margin-top:6px}.image-edit-preview.preview-side .shade{background:linear-gradient(90deg,#09283ef5,#09283eaa 45%,transparent 90%)}.image-edit-preview.preview-panel .copy{background:#09283ee8;padding:15px;border-radius:8px;right:25%}.image-edit-preview.preview-bottom .shade{background:linear-gradient(0deg,#09283ef0,transparent 55%)}.image-edit-preview.preview-split img{left:43%;width:57%}.image-edit-preview.preview-split .shade{background:linear-gradient(90deg,#09283e 43%,transparent 43%)}.image-edit-preview.preview-split .copy{right:60%}
 
-/* v2.2.1: new light/dark reception tiles */
+/* v2.4.0: new light/dark reception tiles */
 .screen.tiles{background:#edf4f5;color:#19384a}.screen.tiles:before,.screen.tiles:after{opacity:.20}
 .screen.tiles.dark{background:#09283e;color:#f4fbfc}.screen.tiles.dark:before,.screen.tiles.dark:after{opacity:.65}
 .screen.tiles .screen-inner{padding:3.6vh 4.2vw;display:block}
@@ -88,7 +88,7 @@
 .screen:not(.light) .rail-clock{color:#fff}
 @media(max-width:850px){.tile-grid{gap:1vw}.tile-feature-copy{padding:1.4vw}.tile-weather{padding:1.2vw}}
 
-/* v2.2.1 – one-line greeting and integrated weather clock */
+/* v2.4.0 – one-line greeting and integrated weather clock */
 .screen.tiles .tile-header{gap:2.2vw}
 .screen.tiles .tile-greeting{min-width:0;display:flex;align-items:center}
 .screen.tiles .tile-greeting h1{font-size:clamp(22px,2.65vw,60px);font-weight:300;line-height:1.14;letter-spacing:-.025em;white-space:nowrap}
@@ -102,7 +102,7 @@
 .screen.tiles .tile-weather-desc{font-size:clamp(13px,1.15vw,26px)}
 @media(max-width:1050px){.screen.tiles .tile-greeting h1{font-size:2.5vw}.screen.tiles .tile-weather .rail-clock{width:9vw;height:9vw}}
 
-/* v2.2.1: high-contrast welcome pages and compact weather details */
+/* v2.4.0: high-contrast welcome pages and compact weather details */
 .screen.welcome-clean.light{background:#f7fafb!important;color:#12334b!important}
 .screen.welcome-clean.light:before,.screen.welcome-clean.light:after{display:none!important}
 .screen.welcome-clean.light .screen-inner{background:linear-gradient(110deg,#ffffff 0%,#ffffff 68%,#f1f7f8 100%);color:#12334b}
@@ -136,7 +136,7 @@
 .screen.welcome-clean.light .progress{display:none!important}
 .screen.welcome-clean.light.screen-fade{animation:none!important}
 
-/* v2.2.1 – balanced editorial event typography */
+/* v2.4.0 – balanced editorial event typography */
 .screen.welcome-clean.light .screen-inner{padding:6.2vh 5.2vw 4.8vh!important}
 .screen.welcome-clean.light .screen-top{align-items:center}
 .screen.welcome-clean.light .screen-logo{height:10vh;max-height:115px}
@@ -148,10 +148,10 @@
 .screen.welcome-clean.light .event-room{font-size:clamp(19px,1.8vw,34px);font-weight:500!important;margin-top:3.2vh;color:#12334b!important;text-shadow:none!important}
 .screen.welcome-clean.light .screen-bottom{padding-top:1.6vh;font-size:clamp(13px,1.05vw,21px)}
 .screen.welcome-clean.light .screen-content *{filter:none!important}
-/* v2.2.1: Respect editorial line breaks in event headlines. */
+/* v2.4.0: Respect editorial line breaks in event headlines. */
 .screen.welcome-clean #eventFitTitle{white-space:pre-line;hyphens:none;word-break:normal;overflow-wrap:normal;max-width:100%;}
 
-/* v2.2.1: QR gets its own column, never overlays the headline. */
+/* v2.4.0: QR gets its own column, never overlays the headline. */
 .tile-feature-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:1.7vw;justify-content:initial;min-height:0}
 .tile-feature-text{min-width:0;display:flex;flex-direction:column;gap:.7vw}
 .tile-feature h2{font-size:clamp(23px,2.35vw,52px);line-height:1.12;font-weight:400;overflow-wrap:normal;word-break:normal;hyphens:none;white-space:normal}
@@ -164,7 +164,7 @@
 .screen-qr .tile-qr-label{font-size:clamp(12px,1vw,19px)}
 .tile-feature-text h2{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none}
 
-/* v2.2.1 – single editorial split for fullscreen content; event welcomes untouched */
+/* v2.4.0 – single editorial split for fullscreen content; event welcomes untouched */
 .screen.editorial-full{background:#fff!important;color:#101828!important;animation:none!important}
 .screen.editorial-full .editorial-wrap{height:100%;width:100%;display:grid;grid-template-columns:45% 55%;overflow:hidden}
 .screen.editorial-full .editorial-left{background:#fff;display:flex;flex-direction:column;min-width:0;min-height:0;padding:4.2vh 3.2vw 3.4vh 4vw;box-sizing:border-box}
@@ -200,7 +200,7 @@
 @keyframes wps-exit{from{opacity:1}to{opacity:0}}
 @media(prefers-reduced-motion:reduce){#screenRoot>.screen.wps-enter,#screenRoot>.screen.wps-exit{animation:none!important}}
 
-/* v2.2.1 – GPU-friendly Ken-Burns-Zoom. Only the photo layer moves. */
+/* v2.4.0 – GPU-friendly Ken-Burns-Zoom. Only the photo layer moves. */
 @keyframes wpsPhotoZoom {
   from { transform: translate3d(0,0,0) scale3d(1,1,1); }
   to   { transform: translate3d(0,0,0) scale3d(1.04,1.04,1); }
@@ -224,7 +224,7 @@
   .screen > .screen-media:is(img) { animation: none; will-change: auto; }
 }
 
-/* v2.2.1: subtle weather-icon motion, with reduced-motion support. */
+/* v2.4.0: subtle weather-icon motion, with reduced-motion support. */
 .wps-weather-animated{display:inline-block;transform-origin:center center;will-change:transform;animation:wps-weather-bob 5s ease-in-out infinite}
 .wps-weather-sun{animation:wps-weather-sun 10s ease-in-out infinite}
 .wps-weather-cloud{animation:wps-weather-drift 6s ease-in-out infinite}
@@ -238,23 +238,23 @@
 @keyframes wps-weather-storm{0%,85%,100%{transform:translateY(0)}90%{transform:translateY(-3px)}95%{transform:translateY(2px)}}
 @media(prefers-reduced-motion:reduce){.wps-weather-animated{animation:none!important}}
 
-/* v2.2.1: independent crossfade of dashboard feature cards. */
+/* v2.4.0: independent crossfade of dashboard feature cards. */
 .screen.tiles .tile-grid{position:relative}
 .screen.tiles .tile-feature.wps-tile-leaving{pointer-events:none;animation:wps-tile-fade-out var(--wps-transition,1.2s) ease-in-out both!important}
 .screen.tiles .tile-feature.wps-tile-arriving{position:absolute;z-index:2;box-sizing:border-box;animation:wps-tile-fade-in var(--wps-transition,1.2s) ease-in-out both!important}
 @keyframes wps-tile-fade-in{from{opacity:0}to{opacity:1}}
 @keyframes wps-tile-fade-out{from{opacity:1}to{opacity:0}}
 @media(prefers-reduced-motion:reduce){.screen.tiles .tile-feature.wps-tile-leaving,.screen.tiles .tile-feature.wps-tile-arriving{animation:none!important}}
-/* v2.2.1: personal guest welcome gets a more prominent name; other welcome types unchanged. */
+/* v2.4.0: personal guest welcome gets a more prominent name; other welcome types unchanged. */
 .screen.welcome-clean.welcome-visit .screen-content{max-width:90%!important}
 .screen.welcome-clean.welcome-visit .screen-title{font-size:clamp(32px,4.6vw,88px);line-height:1.13}
 
-/* v2.2.1: klarer Fokus in der Eingabemaske */
+/* v2.4.0: klarer Fokus in der Eingabemaske */
 .wps-advanced{border:1px solid #dce5e8;border-radius:10px;padding:13px 16px;background:#fafcfd;width:100%}
 .wps-advanced summary{cursor:pointer;font-weight:650;color:#173a4c;list-style:revert}
 .wps-advanced[open] summary{margin-bottom:6px}
 #modalContent form .toolbar{margin-top:22px}
-/* v2.2.1 – Tageszeitbegrüßung rechtsbündig im Kopfbereich */
+/* v2.4.0 – Tageszeitbegrüßung rechtsbündig im Kopfbereich */
 .screen.tiles .tile-greeting{justify-content:flex-end;text-align:right}
 .screen.tiles .tile-greeting h1{text-align:right;max-width:100%}
 
@@ -269,7 +269,7 @@
 .agenda-pages{margin-top:1.5vh;color:#73818e;font-size:clamp(11px,.85vw,18px)}
 .agenda-edit-row{display:grid;grid-template-columns:115px minmax(0,1fr) auto;gap:8px;margin:8px 0}.agenda-edit-row input{min-width:0}.agenda-editor{border-top:1px solid #dfe7eb;padding-top:15px}
 
-/* v2.2.1 – WPS Live-Agenda im Stil einer Haltestellenanzeige */
+/* v2.4.0 – WPS Live-Agenda im Stil einer Haltestellenanzeige */
 .agenda-panel{justify-content:center;padding:6vh 3.8vw 6vh 3.5vw}
 .agenda-live-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:3vh}
 .agenda-heading{margin:0}
@@ -297,7 +297,7 @@
 @media(prefers-reduced-motion:reduce){.agenda-live-dot:after{animation:none}}
 
 
-/* v2.2.1 – subtle one-sided depth at the editorial split boundary.
+/* v2.4.0 – subtle one-sided depth at the editorial split boundary.
    Right-hand overlay works for agenda, photos and other editorial fullscreen content. */
 .screen.editorial-full .editorial-right::after,
 .screen.editorial-full.agenda-full .agenda-panel::before{
@@ -316,7 +316,7 @@
 .screen.editorial-full.agenda-full .agenda-panel{position:relative;isolation:isolate}
 .screen.editorial-full.agenda-full .agenda-panel::before{display:block}
 
-/* v2.2.1 – dezente Kacheltiefe, nur CSS; Editorial-Trennschatten unverändert. */
+/* v2.4.0 – dezente Kacheltiefe, nur CSS; Editorial-Trennschatten unverändert. */
 .screen.tiles .tile {
   box-shadow: 0 5px 12px rgba(10,39,53,.065), 0 16px 38px rgba(10,39,53,.11);
 }
@@ -324,14 +324,14 @@
   box-shadow: 0 6px 16px rgba(0,8,17,.19), 0 18px 42px rgba(0,8,17,.26);
 }
 
-/* v2.2.1 – ausschließlich Verwaltungsmaske, keine Änderung der Bildschirmdarstellung */
+/* v2.4.0 – ausschließlich Verwaltungsmaske, keine Änderung der Bildschirmdarstellung */
 .wps-welcome-form .wps-form-section{margin:10px 0 0;padding-top:12px;border-top:1px solid #dce7eb;color:#15394c;font-size:1.05rem}
 .wps-welcome-form #agendaSettings{padding:14px 16px;background:#f1f7f8;border:1px solid #dce9ec;border-radius:12px}
 .wps-welcome-form #agendaEditor[hidden]{display:none!important}
 .wps-welcome-form .wps-summary{padding:13px 16px;background:#e8f5f5;border:1px solid #d0e9e9;border-radius:10px;color:#164657}
 .wps-welcome-form .toggle{font-weight:600}
 
-/* v2.2.1: sichtbarer Wechsel zwischen Empfang und Verwaltung */
+/* v2.4.0: sichtbarer Wechsel zwischen Empfang und Verwaltung */
 .side .version{padding:0 12px 12px}
 .side .mode-switch{display:flex;align-items:center;gap:10px;padding:12px 13px;margin-bottom:10px;border-radius:12px;background:#1b566b;color:#fff;text-decoration:none;font-weight:700;font-size:13px;line-height:1.3;border:1px solid #39798b;box-shadow:0 5px 16px #041c2a36;transition:background .15s,transform .15s,box-shadow .15s}
 .side .mode-switch:hover,.side .mode-switch:focus-visible{background:#23758b;transform:translateY(-1px);box-shadow:0 8px 18px #041c2a50}
@@ -339,7 +339,7 @@
 .side .mode-switch-arrow{margin-left:auto;font-size:18px}
 .side .mode-version{font-size:11px;opacity:.8;line-height:1.5}
 
-/* v2.2.1 – Login-Komfort und Anzeige des angemeldeten Kontos; Display unverändert. */
+/* v2.4.0 – Login-Komfort und Anzeige des angemeldeten Kontos; Display unverändert. */
 .wps-password-wrap{position:relative}
 .wps-password-wrap input{padding-right:50px}
 .wps-password-eye{position:absolute;right:5px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:40px;height:38px;padding:0;background:transparent;color:#526e7c;border-radius:7px}
@@ -350,7 +350,7 @@
 .wps-current-user-dot{width:8px;height:8px;flex:none;background:#119c9e;border-radius:50%}
 @media(max-width:1100px){.wps-current-user{max-width:100%;order:-1}}
 
-/* v2.2.1: LG webOS compatibility; other browsers retain original layout. */
+/* v2.4.0: LG webOS compatibility; other browsers retain original layout. */
 html.wps-lg .screen.tiles .screen-inner{height:100%;box-sizing:border-box;}
 html.wps-lg .screen.tiles .tile-header{height:17%;min-height:0;}
 html.wps-lg .screen.tiles .tile-grid{height:79%;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);grid-template-columns:minmax(0,1.55fr) minmax(0,.92fr);}
@@ -364,7 +364,7 @@ html.wps-lg .screen.tiles .tile-date{flex:0 0 auto;margin-right:1vw;}
 html.wps-lg .screen.tiles .tile-event > div:last-child{min-width:0;}
 html.wps-lg .screen.tiles .tile-weather{min-height:0;overflow:hidden;}
 html.wps-lg .screen.tiles .tile-footer{bottom:1.3vh;}
-/* v2.2.1: four appointments with breathing room at the bottom.
+/* v2.4.0: four appointments with breathing room at the bottom.
    Compact the heading and row padding rather than shrinking type or cards. */
 html.wps-lg .screen.tiles .tile-events{padding-top:1.15vw;padding-bottom:1.15vw;box-sizing:border-box;}
 html.wps-lg .screen.tiles .tile-events h2{margin-bottom:.65vw;}
@@ -373,7 +373,7 @@ html.wps-lg .screen.tiles .tile-event{padding:.48vw 0;}
 html.wps-lg .screen.tiles:before,html.wps-lg .screen.tiles:after{animation:none!important;filter:none!important;}
 html.wps-lg .screen.tiles .tile-photo img{will-change:auto;backface-visibility:visible;-webkit-backface-visibility:visible;}
 
-/* v2.2.1: Flexbox-gap fallback for older LG webOS; display-only. */
+/* v2.4.0: Flexbox-gap fallback for older LG webOS; display-only. */
 html.wps-lg .screen.tiles .tile-events{gap:0;}
 html.wps-lg .screen.tiles .tile-events h2{margin:0 0 1.1vw 0;flex-shrink:0;}
 html.wps-lg .screen.tiles .tile-event{gap:0;padding:.7vw 0;flex-shrink:0;}
@@ -399,7 +399,7 @@ html.wps-lg .screen.editorial-full .editorial-main > * + *{margin-top:2vh;}
 html.wps-lg .screen.editorial-full .editorial-top{gap:0;}
 html.wps-lg .screen.editorial-full .editorial-bottom{gap:0;}
 
-/* v2.2.1: LG webOS fullscreen welcome geometry.
+/* v2.4.0: LG webOS fullscreen welcome geometry.
    Older webOS Chromium may collapse flex:1 inside an absolute inset container.
    Explicit bounds keep the header, centered welcome copy and footer independent
    of flex sizing; tile dashboard and agenda are intentionally untouched. */
@@ -429,12 +429,12 @@ html.wps-lg .screen.welcome-clean .screen-bottom{
 html.wps-lg .screen.welcome-clean .screen-subtitle{margin-top:3vh;}
 html.wps-lg .screen.welcome-clean .event-room{margin-top:3.2vh;}
 
-/* Verwaltung 2.2.1 */
+/* Verwaltung 2.4.0 */
 .admin-group217{margin-top:20px;border-top:1px solid #dce7eb;padding-top:12px}.admin-group217 h3,.admin-group217 summary{font-size:17px;font-weight:700;margin:0 0 8px;color:#143146}.admin-group217 summary{cursor:pointer;padding:10px;background:#edf3f5;border-radius:8px}.admin-status217{display:inline-block;margin-top:6px;border-radius:20px;padding:3px 9px;font-size:12px;background:#e4f2ee;color:#17634c}.admin-status217.off{background:#edf0f2;color:#64727a}.admin-search217{margin-top:16px;width:100%;max-width:480px}.admin-group217 .item[hidden]{display:none!important}.admin-dashgrid217{display:grid;grid-template-columns:1fr 1fr;gap:24px}.admin-dashgrid217>div{min-width:0}.admin-preview-frame218{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#143146}.admin-preview217{position:absolute;top:0;left:0;width:1920px;height:1080px;border:0;transform-origin:top left;display:block}.program-block218{border:1px solid #dce6eb;border-radius:12px;overflow:hidden;margin-top:22px}.program-head218{background:#edf4f6;padding:15px 18px;border-bottom:1px solid #dce6eb}.program-head218 h3{margin:0;font-size:17px;color:#143146}.program-head218 p{margin:6px 0 0}.program-body218{padding:0 18px}.program-body218>p{padding:15px 0;margin:0}.program-body218 .item:last-child{border-bottom:0}.admin-dashboard217{margin-bottom:18px}.modal .toolbar{position:sticky;bottom:0;background:white;padding:12px 0;z-index:2}@media(max-width:850px){.admin-dashgrid217{grid-template-columns:1fr}}
 
 .monitor-status22{padding:7px 12px;border-radius:20px;font-weight:700;background:#edf4f6;color:#466779}.monitor-status22.online{background:#e5f4e9;color:#21643a}.monitor-status22.offline{background:#fce9e7;color:#a52c25}.monitor-status22.pending{background:#fff0d9;color:#945600}.monitor-fields22{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}.monitor-fields22>div{background:#f3f7f8;border-radius:10px;padding:14px}.monitor-fields22 small,.monitor-fields22 strong{display:block}.monitor-fields22 small{color:#58788a;margin-bottom:6px}.monitor-fields22 strong{font-size:18px}
 
-/* 2.2.1: persistent navigation and independent news ticker */
+/* 2.4.0: persistent navigation and independent news ticker */
 @media(min-width:851px){.shell>.side{position:sticky;top:0;height:100vh;align-self:start;overflow-y:auto;min-height:0}.shell>.side>*{flex-shrink:0}}
 @media(max-width:850px){.shell>.side .version{display:block;margin-top:12px}}
 #newsTicker25{position:fixed;left:0;right:0;bottom:0;height:8vh;min-height:38px;z-index:1000;display:flex;align-items:stretch;background:#c51c28;color:white;box-shadow:0 -4px 16px #0002;overflow:hidden;pointer-events:none}
@@ -449,7 +449,7 @@ body.news-active25 #screenRoot>.screen{height:100%}
 /* Static inline weather SVGs: no emoji font or continuous animation. */
 .tile-weather-icon{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;line-height:1}.tile-weather-icon svg{display:block;width:1em;height:1em}
 
-/* 2.2.1 portrait dashboard: scoped to explicit display orientation. */
+/* 2.4.0 portrait dashboard: scoped to explicit display orientation. */
 html.wps-portrait .screen.tiles .screen-inner{padding:3vh 5vw 3.2vh;height:100%;display:flex;flex-direction:column}
 html.wps-portrait .screen.tiles .tile-header{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:1fr auto;gap:0;height:15%;flex:none;padding-bottom:1.5vh}
 html.wps-portrait .screen.tiles .tile-header .screen-logo{width:34vw;height:6vh;max-width:none;grid-column:1;grid-row:1}
@@ -485,7 +485,7 @@ html.wps-portrait .screen.tiles .tile-event-title{font-size:2.8vw;overflow-wrap:
 html.wps-portrait .screen.tiles .tile-event-sub{font-size:2.1vw}
 html.wps-portrait .screen.tiles .tile-footer{left:5vw;right:5vw;bottom:1vh;font-size:1.65vw}
 
-/* 2.2.1: portrait-only editorial layouts and safe header geometry */
+/* 2.4.0: portrait-only editorial layouts and safe header geometry */
 html.wps-portrait .screen.tiles .tile-header{height:auto;min-height:16%;grid-template-rows:auto auto;align-content:center;padding-bottom:1.6vh;row-gap:1vh}
 html.wps-portrait .screen.tiles .tile-header .rail-clock{width:17.25vw;height:17.25vw;max-width:210px;max-height:210px}
 html.wps-portrait .screen.tiles .tile-greeting h1{font-size:4.5vw;line-height:1.12;margin:0;overflow-wrap:break-word}
@@ -544,6 +544,18 @@ button[data-feedback="busy"]::before{content:'';display:inline-block;width:12px;
 button[data-feedback="success"]{background:#dff1e5;color:#19613c}
 button[data-feedback="error"]{background:#fbe5e3;color:#a52a22}
 @keyframes monitorSpin220{to{transform:rotate(360deg)}}
+
+.reception231 .main{margin:0 auto;align-self:start;min-width:0;padding:28px 32px}.reception231 .head{align-items:flex-start;flex-wrap:wrap}.reception231 .head h1{margin-top:0}.reception231 #addWelcomeTop,.reception231 #openDisplay{display:none}.reception231 .head .actions{align-items:center}.reception231 .section.active#overview{display:grid;gap:18px}.reception-status231 .card{padding:14px 20px}.reception-status231 h2{font-size:16px;margin:0 0 8px}.reception-status231 .item{padding:5px 0;border:0}.reception-status231 p{margin:5px 0 0}.reception-shortcuts231{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.reception-shortcuts231 button{text-align:left;padding:20px;min-height:88px}.reception-shortcuts231 button small{display:block;font-weight:400;margin-top:6px;color:#e0f3f5}.reception-grid231{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:18px;align-items:start}.reception-preview231 h3{margin-top:0}.reception-list231 h2{margin-top:0}.reception231 #instant>.card{max-width:740px}.reception231 .side .version{margin-top:auto}@media(max-width:1100px){.reception-grid231{grid-template-columns:1fr}.reception-preview231{max-width:420px}}@media(max-width:850px){.reception231 .main{padding:16px}.reception-shortcuts231{grid-template-columns:1fr}.reception-status231 .cards{grid-template-columns:1fr!important}}
+
+/* Compact shared monitor summary, independent of generic item/grid styles. */
+.simple-monitor232 .simple-monitor-list232{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;margin:12px 0 8px}.simple-monitor232 .simple-monitor-entry232{display:flex;align-items:center;justify-content:flex-start;gap:10px;border:0;padding:0;margin:0;min-width:0}.simple-monitor232 .monitor-status22{white-space:nowrap;flex-shrink:0;padding:5px 10px}.simple-monitor232>p.muted{margin:8px 0 0;border:0}.simple-monitor232{margin-bottom:16px}.reception-status231 .simple-monitor232{margin-bottom:0}
+
+/* 2.4.0: Bildbibliothek – kompakte Aktionen und konsistente Abstände */
+#library #libDefaults { margin-top:16px; }
+#library #libForm > .row { display:flex; justify-content:flex-start; align-items:center; flex-wrap:wrap; gap:12px; margin-top:16px; }
+#library #libInfo { margin:14px 0 16px; }
+#library #libInfo:empty { display:none; }
+#library #libPreview { margin-top:4px; }
 </style></head><body><div id="app"></div><div id="modal" class="modal-back"><div class="modal" id="modalContent"></div></div><div id="toast" class="toast"></div><script>
 (function(){
  var ua=navigator.userAgent||'';
@@ -555,7 +567,7 @@ button[data-feedback="error"]{background:#fbe5e3;color:#a52a22}
 (function(){
  var log=[];
  function box(){var el=document.getElementById('wps-diagnostic');if(!el){el=document.createElement('div');el.id='wps-diagnostic';el.style.cssText='position:fixed;z-index:2147483647;left:2%;top:2%;width:96%;max-height:95%;overflow:auto;background:#fff;color:#102d42;padding:25px;font:22px/1.4 Arial,sans-serif;border:5px solid #e08d24;box-sizing:border-box';document.body.appendChild(el)}return el}
- function show(){var err=log.some(function(x){return /FEHLER|ERROR|weiß/i.test(x)});if(!err&&!/(?:[?&])diag=1(?:&|$)/.test(location.search))return;var el=box();el.textContent='WPS LG-DIAGNOSE 2.2.1 – '+log.join(' | ')}
+ function show(){var err=log.some(function(x){return /FEHLER|ERROR|weiß/i.test(x)});if(!err&&!/(?:[?&])diag=1(?:&|$)/.test(location.search))return;var el=box();el.textContent='WPS LG-DIAGNOSE 2.4.0 – '+log.join(' | ')}
  window.wpsDiag=function(m){log.push(String(m));show()};
  window.onerror=function(msg,url,line,col,error){window.wpsDiag('JS-FEHLER: '+msg+' (Zeile '+line+', Spalte '+col+')');return false};
  window.onunhandledrejection=function(e){window.wpsDiag('PROMISE-FEHLER: '+(e.reason&&e.reason.message||e.reason||'unbekannt'))};
@@ -592,7 +604,7 @@ const $ = s => document.querySelector(s);
 const escapeHtml = s => String(s !== null && s !== void 0 ? s : '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const uid = () => Math.random().toString(36).slice(2, 11);
 const isoDay = d => { let x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
-// WPS 2.2.1: Supabase UTC time is authoritative; Berlin DST is computed from UTC.
+// WPS 2.4.0: Supabase UTC time is authoritative; Berlin DST is computed from UTC.
 // No dependence on the LG device clock or its configured time zone for event decisions.
 let wpsServerEpoch = null;
 let wpsLocalAnchor = 0;
@@ -625,7 +637,7 @@ function wpsSyncServerTime(iso) {
 
 const today = isoDay(wpsBerlinNow());
 const tomorrow = isoDay(Date.now() + 86400000);
-const defaultData = () => ({ settings: { layout: 'tiles', theme: 'light', weather: true, defaultDuration: 12, transitionDuration: 1.2, tilesPerFullscreen: 3, welcomeBefore: 60, welcomeAfter: 30, showClock: true, greetings: { morning: 'Guten Morgen, schön, dass Sie da sind.', day: 'Guten Tag, herzlich willkommen bei WPS.', evening: 'Guten Abend, wir freuen uns auf Sie.' }, greetingTimes: { morningEnd: 11, dayEnd: 18 } }, welcomes: [{ id: uid(), type: 'Training', title: 'iSAQB CPSA-A AGENTA', subtitle: 'Herzlich willkommen bei WPS!', date: tomorrow, start: '09:00', end: '17:00', room: 'Schulungsraum', enabled: true, showInDashboard: true, fullscreen: true, qr: '' }], contents: [{ id: uid(), kind: 'text', title: 'Software. Menschen. Zukunft.', subtitle: 'Wir gestalten digitale Lösungen, die im Alltag funktionieren.', eyebrow: 'WPS Workplace Solutions', duration: 12, enabled: true, media: '', qr: '' }, { id: uid(), kind: 'text', title: 'Softwarearchitektur mit Weitblick', subtitle: 'Von der Idee bis zur nachhaltigen Lösung.', eyebrow: 'Unsere Expertise', duration: 12, enabled: true, media: '', qr: '' }, { id: uid(), kind: 'text', title: 'Gemeinsam besser werden', subtitle: 'Trainings, Austausch und Weiterbildung bei WPS.', eyebrow: 'WPS Academy', duration: 12, enabled: true, media: '', qr: '' }], override: null });
+const defaultData = () => ({ settings: { layout: 'tiles', theme: 'light', weather: true, defaultDuration: 12, transitionDuration: 1.2, tilesPerFullscreen: 3, welcomeBefore: 60, welcomeAfter: 30, agendaBefore: 30, agendaAfter: 30, agendaInterval: 12, showClock: true, greetings: { morning: 'Guten Morgen, schön, dass Sie da sind.', day: 'Guten Tag, herzlich willkommen bei WPS.', evening: 'Guten Abend, wir freuen uns auf Sie.' }, greetingTimes: { morningEnd: 11, dayEnd: 18 } }, welcomes: [{ id: uid(), type: 'Training', title: 'iSAQB CPSA-A AGENTA', subtitle: 'Herzlich willkommen bei WPS!', date: tomorrow, start: '09:00', end: '17:00', room: 'Schulungsraum', enabled: true, showInDashboard: true, fullscreen: true, qr: '' }], contents: [{ id: uid(), kind: 'text', title: 'Software. Menschen. Zukunft.', subtitle: 'Wir gestalten digitale Lösungen, die im Alltag funktionieren.', eyebrow: 'WPS Workplace Solutions', duration: 12, enabled: true, media: '', qr: '' }, { id: uid(), kind: 'text', title: 'Softwarearchitektur mit Weitblick', subtitle: 'Von der Idee bis zur nachhaltigen Lösung.', eyebrow: 'Unsere Expertise', duration: 12, enabled: true, media: '', qr: '' }, { id: uid(), kind: 'text', title: 'Gemeinsam besser werden', subtitle: 'Trainings, Austausch und Weiterbildung bei WPS.', eyebrow: 'WPS Academy', duration: 12, enabled: true, media: '', qr: '' }], override: null });
 let data = defaultData();
 const displayNames213={doro60:'Doro 60 Querformat',doro64:'Doro 64 Hochformat'};
 function targets213(item){return item && Array.isArray(item.displays)?item.displays:Object.keys(displayNames213);}
@@ -680,6 +692,11 @@ async function login(email, password) {
     session = body;
     localStorage.setItem(SESSION_KEY, JSON.stringify(session));
     await loadRemote();
+    const loginUrl = new URL(location.href);
+    loginUrl.searchParams.delete('verwaltung');
+    loginUrl.searchParams.delete('tab');
+    loginUrl.searchParams.set('admin','1');
+    history.replaceState(null,'',loginUrl.href);
     admin();
 }
 function loginScreen(error = '') {
@@ -702,8 +719,9 @@ async function loadRemote() {
     const settings = (_a = states.find(x => x.id === 'settings')) === null || _a === void 0 ? void 0 : _a.data;
     const override = (_d = (_c = (_b = states.find(x => x.id === 'override')) === null || _b === void 0 ? void 0 : _b.data) === null || _c === void 0 ? void 0 : _c.value) !== null && _d !== void 0 ? _d : null;
     // Kein Demoinhalt auf dem Produktivsystem anzeigen.
-    data = { settings: { ...defaultData().settings, ...(settings || {}) }, welcomes: welcomes.map(x => x.data), contents: contents.map(x => x.data), override };
+    data = { settings: { ...defaultData().settings, ...(settings || {}) }, welcomes: welcomes.map(x => x.data).filter(x=>!x.recordType), contents: contents.map(x => x.data), override };
     remoteSnapshot = JSON.parse(JSON.stringify(data));
+    await readCentral2310();
 }
 async function persist() {
     const before = remoteSnapshot || { welcomes: [], contents: [], settings: null, override: null };
@@ -732,7 +750,7 @@ function save() {
     saveQueue = saveQueue.then(async () => { data = next; await persist(); refresh(); toast('In Supabase gespeichert'); }).catch(err => { console.error(err); alert('Speichern fehlgeschlagen: ' + err.message + '\nBitte die Seite nicht schließen und erneut versuchen.'); });
     return saveQueue;
 }
-// v2.2.1: A hung network request must not block subsequent display updates.
+// v2.4.0: A hung network request must not block subsequent display updates.
 let displayLoadPending = false;
 async function loadDisplay() {
     var _a;
@@ -742,10 +760,11 @@ async function loadDisplay() {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
     try {
-        const res = await fetch(DISPLAY_URL, { cache: 'no-store', signal: controller.signal });
+        const res = await fetch(DISPLAY_URL+'?schema=2', { cache: 'no-store', signal: controller.signal });
         if (!res.ok)
             throw Error('Empfangsschnittstelle ' + res.status);
         const incoming = await res.json();
+
         if (!incoming.serverTime || !wpsSyncServerTime(incoming.serverTime))
             throw Error('Supabase liefert keine gültige serverTime. Bitte Edge Function aktualisieren.');
         if (incoming.status !== 'ready' || !Array.isArray(incoming.welcomes) || !Array.isArray(incoming.contents))
@@ -754,9 +773,10 @@ async function loadDisplay() {
         const override = (_a = incoming.override) !== null && _a !== void 0 ? _a : null;
         const id = monitorParams.get('screen') || (monitorParams.get('orientation')==='portrait'?'doro64':'doro60');
         const allowed = item => targets213(item).includes(id);
+        const previousCentral=JSON.stringify(central2310); central2310={test_terms:(incoming.terms||[]).filter(allowed),test_visitors:(incoming.visitors||[]).filter(allowed)};
         const next = { settings, welcomes: incoming.welcomes.filter(allowed), contents: incoming.contents.filter(allowed), override: override && allowed(override.item) ? override : null };
-        if (JSON.stringify(next) !== JSON.stringify(data)) {
-            const programChanged = JSON.stringify([data.settings,data.welcomes,data.contents]) !== JSON.stringify([next.settings,next.welcomes,next.contents]);
+        if (JSON.stringify(next) !== JSON.stringify(data) || previousCentral!==JSON.stringify(central2310)) {
+            const programChanged = previousCentral!==JSON.stringify(central2310) || JSON.stringify([data.settings,data.welcomes,data.contents]) !== JSON.stringify([next.settings,next.welcomes,next.contents]);
             data = next;
             if (programChanged) renderScreen(true);
             else syncNewsTicker25();
@@ -768,7 +788,7 @@ async function loadDisplay() {
     }
 }
 // Dedicated physical display only; previews never report or auto-update.
-const WPS_BUILD = '2.2.1';
+const WPS_BUILD = '2.4.0';
 const monitorParams = new URLSearchParams(location.search);
 const monitorToken = new URLSearchParams(location.hash.slice(1)).get('monitorToken');
 const monitorTest = false;
@@ -827,6 +847,7 @@ async function renderMonitorStatus(panel, id) {
         const pending = !!r.release && r.release !== r.version;
         status.className = 'monitor-status22 '+(!online?'offline':pending?'pending':'online');
         status.textContent = !online?'Keine aktuelle Meldung':pending?'Online · Update ausstehend':'Online (Heartbeat)';
+        const simple=document.querySelector('[data-simple-monitor="'+id+'"]');if(simple){simple.className='monitor-status22 '+(online?'online':'offline');simple.textContent=online?'Online':'Offline';}
         fields.innerHTML = [['Installierte Version',r.version||'unbekannt'],['Freigegebene Version',r.release||'keine'],['Letzte Meldung',r.last_seen?new Date(r.last_seen).toLocaleString('de-DE',{timeZone:'Europe/Berlin'}):'–']].map(x=>'<div><small>'+escapeHtml(x[0])+'</small><strong>'+escapeHtml(x[1])+'</strong></div>').join('');
         button.disabled = button.dataset.feedback === 'busy';
         button.onclick = async () => {
@@ -847,7 +868,7 @@ async function renderMonitorStatus(panel, id) {
             } catch(e) {monitorFeedback220(button,'error','✕ Fehlgeschlagen');window.alert('Freigabe fehlgeschlagen: '+e.message);}
             finally {button.disabled=false;renderMonitorStatus(panel,id);}
         };
-    } catch(e) {console.warn('Monitoring-Status:',e);status.className='monitor-status22 offline';status.textContent='Monitoring nicht erreichbar';button.disabled=true;return false;}
+    } catch(e) {console.warn('Monitoring-Status:',e);status.className='monitor-status22 offline';status.textContent='Monitoring nicht erreichbar';const simple=document.querySelector('[data-simple-monitor="'+id+'"]');if(simple){simple.className='monitor-status22 offline';simple.textContent='Status unbekannt';}button.disabled=true;return false;}
     return true;
 }
 function refreshDisplaySafely() { loadDisplay().catch(err => console.warn('Display-Synchronisierung:', err)); }
@@ -857,7 +878,7 @@ async function startApp() {
         display();
         refreshDisplaySafely();
         setInterval(refreshDisplaySafely, 15000);
-        monitorCycle(); setInterval(monitorCycle, 60000);
+        /* Testbuild: keine Heartbeats oder Versionsfreigaben */
         window.addEventListener('online', refreshDisplaySafely);
         document.addEventListener('visibilitychange', () => { if (!document.hidden)
             refreshDisplaySafely(); });
@@ -955,6 +976,7 @@ function eligible(w, now = wpsBerlinNow()) {
     if (!(now instanceof Date)) now = wpsBerlinNow();
     if (!w.enabled || w.fullscreen === false || (w.agendaEnabled && agendaEntries(w).length)) return false;
     const start = new Date(w.date + 'T' + (w.start || '09:00') + ':00');
+    if(w.custom && w.from && w.to) return now >= new Date(w.date+'T'+w.from+':00') && now < new Date(w.date+'T'+w.to+':00');
     const before = w.beforeMinutes != null ? w.beforeMinutes : data.settings.welcomeBefore;
     const after = w.afterMinutes != null ? w.afterMinutes : data.settings.welcomeAfter;
     return now >= new Date(start.getTime() - before * 60000) && now <= new Date(start.getTime() + after * 60000);
@@ -966,10 +988,9 @@ function activeAgendaItems(now = wpsBerlinNow()) {
 }
 function permanentAgenda(now = wpsBerlinNow()) {
     const day = isoDay(now), clock = now.toTimeString().slice(0, 5);
-    const w = data.welcomes.find(w => agendaPriority(w, now));
-    return w ? { id: 'agenda-' + w.id, kind: 'agenda', welcome: w, title: w.title, subtitle: w.subtitle, duration: 20 } : null;
+    const drafts=draftAgendas238(now); const old=data.welcomes.filter(w=>agendaPriority(w,now)).map(w=>({id:'agenda-'+w.id,kind:'agenda',welcome:w,title:w.title,subtitle:w.subtitle,duration:12})); const all=old.concat(drafts); return all.length?all[Math.floor(now.getTime()/(agendaSetting312("agendaInterval",12,5,120)*1000))%all.length]:null;
 }
-function fullRotationItems() { return [...data.contents.filter(c => c.enabled && c.displayMode === 'fullscreen'), ...activeAgendaItems()]; }
+function fullRotationItems() { return [...data.contents.filter(c => c.enabled && c.displayMode === 'fullscreen'), ...activeAgendaItems(), ...draftContents237()]; }
 function agendaRight(item, now = wpsBerlinNow()) {
     const w = item.welcome, entries = agendaEntries(w), time = now.toTimeString().slice(0, 5);
     const current = now < new Date(w.date + 'T' + (w.start || '09:00') + ':00') ? -1 : entries.findLastIndex((x, i) => x.time <= time && (i === entries.length - 1 ? time < (w.end || '23:59') : time < entries[i + 1].time));
@@ -994,18 +1015,18 @@ function termStillUpcoming(w, now = wpsBerlinNow()) {
     var _a, _b;
     if (!w.enabled || w.showInDashboard === false)
         return false;
-    const endTime = w.type === 'Besuch'
+    const endTime = w.custom && w.to ? new Date(w.date+'T'+w.to+':00') : w.type === 'Besuch'
         ? new Date(new Date(`${w.date}T${w.start || '09:00'}:00`).getTime() + ((_b = (_a = w.afterMinutes) !== null && _a !== void 0 ? _a : data.settings.welcomeAfter) !== null && _b !== void 0 ? _b : 30) * 60000)
         : new Date(`${w.date}T${w.end || w.start || '17:00'}:00`);
     return Number.isFinite(endTime.getTime()) && now <= endTime;
 }
 function upcoming() {
     const now = wpsBerlinNow();
-    const welcomes = data.welcomes.filter(w => termStillUpcoming(w, now));
-    const contentEvents = data.contents.filter(c => c.enabled && c.showInTermList === true && /^\d{4}-\d{2}-\d{2}$/.test(c.eventDate || '')).map(c => ({ id: 'content-' + c.id, type: 'Veranstaltung', title: c.title, room: c.eventLocation || '', date: c.eventDate, start: c.eventTime || '', end: c.eventTime || '' })).filter(w => { const end = new Date(w.date + 'T' + (w.start || '23:59') + ':00'); return Number.isFinite(end.getTime()) && end >= now; });
+    const welcomes = visibleWelcomes239().filter(w => termStillUpcoming(w, now));
+    const contentEvents = data.contents.concat(draftContents237()).filter(c => c.enabled && c.showInTermList === true && /^\d{4}-\d{2}-\d{2}$/.test(c.eventDate || '')).map(c => ({ id: 'content-' + c.id, type: 'Veranstaltung', title: c.title, room: c.eventLocation || '', date: c.firstDate || c.eventDate, endDate:c.eventDate, start: c.eventTime || '', end: c.endTime || c.eventTime || '' })).filter(w => { const end = new Date((w.endDate || w.date) + 'T' + (w.end || w.start || '23:59') + ':00'); return Number.isFinite(end.getTime()) && end >= now; });
     return [...welcomes, ...contentEvents].sort((a, b) => (a.date + (a.start || '')).localeCompare(b.date + (b.start || '')));
 }
-function getItems() { const now = wpsBerlinNow(); const welcomes = data.welcomes.filter(w => eligible(w, now)).map(w => ({ id: w.id, kind: 'welcome', title: w.title, room: w.room || '', welcomeType: w.type || 'VERANSTALTUNG', subtitle: [w.subtitle, w.room ? `Raum: ${w.room}` : ''].filter(Boolean).join(' · '), eyebrow: `Herzlich willkommen · ${w.type}`, duration: 15, qr: w.qr || '' })); const regular = data.contents.filter(c => c.enabled && (data.settings.layout !== 'tiles' || c.displayMode !== 'fullscreen')).map(c => ({ ...c, duration: Number(c.duration) || 12 })); let result = []; const max = Math.max(welcomes.length, regular.length); for (let i = 0; i < max; i++) {
+function getItems() { const now = wpsBerlinNow(); const welcomes = visibleWelcomes239().filter(w => eligible(w, now)).map(w => ({ id: w.id, kind: 'welcome', title: w.title, room: w.room || '', welcomeType: w.type || 'VERANSTALTUNG', subtitle: w.subtitle || '', eyebrow: w.eyebrow != null ? w.eyebrow : (w.type==='Besuch'?'WIR BEGRÜSSEN':`Herzlich willkommen · ${w.type}`), duration: 15, qr: w.qr || '' })); const regular = data.contents.concat(data.settings.layout==='tiles'?[]:draftContents237()).filter(c => c.enabled && (data.settings.layout !== 'tiles' || c.displayMode !== 'fullscreen')).map(c => ({ ...c, duration: Number(c.duration) || 12 })); let result = []; const max = Math.max(welcomes.length, regular.length); for (let i = 0; i < max; i++) {
     if (welcomes[i])
         result.push(welcomes[i]);
     if (regular[i])
@@ -1073,14 +1094,17 @@ function enhanceAdmin217(){
   search.oninput=()=>{const q=search.value.toLowerCase().trim();rows.forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q));if(q)archive.open=true;};
  }
  group('welcomes',data.welcomes,'w');group('contents',data.contents,'c');
+ const receptionMode = !new URLSearchParams(location.search).has('verwaltung');
  const overview=$('#overview');const panel=document.createElement('div');panel.className='card admin-dashboard217';
  const current=data.override&&data.override.until>wpsAuthoritativeEpoch();
- const todays=data.welcomes.filter(w=>w.enabled&&w.date===day).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
- panel.innerHTML=`<div class="row"><div><h2>Heute am Empfang</h2><p class="muted">${esc(formatDate(day))} · ${current?'Sofortmitteilung aktiv':'Automatikbetrieb'}</p></div><div class="actions"><button id="dashNew217">+ Neuer Termin</button><button class="secondary" id="dashContent217">+ Neuer Inhalt</button></div></div><div class="admin-dashgrid217"><div><h3>Heutige Termine</h3>${todays.map(w=>`<div class="item"><div><strong>${esc(w.title)}</strong><div class="muted">${esc(w.start)} · ${esc(w.room||'')}</div></div></div>`).join('')||'<p class="muted">Heute keine Termine geplant.</p>'}</div><div><h3>Bildschirmvorschau</h3><select id="previewChoice213" style="margin-bottom:12px">${Object.keys(displayNames213).map(id=>`<option value="${id}" ${id===previewChoice213?'selected':''}>${displayNames213[id]}</option>`).join('')}</select><div class="admin-preview-frame218"><iframe title="Live-Vorschau (eigene Browserinstanz)" loading="lazy" src="${esc(previewUrl213(previewChoice213))}" class="admin-preview217"></iframe></div><p class="muted">Simulation der aktuellen Rotation, kein Livebild des LG.</p></div></div>`;
+ const todays=visibleWelcomes239().filter(w=>w.enabled&&w.date===day).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+ panel.innerHTML=`<div class="row"><div><h2>Heute am Empfang</h2><p class="muted">${esc(formatDate(day))} · ${current?'Sofortmitteilung aktiv':'Automatikbetrieb'}</p></div><div class="actions"><button id="dashVisit230">+ Besucher begrüßen</button><button class="secondary" id="dashNew217">+ Neuer Termin</button>${receptionMode?'':'<button class="secondary" id="dashContent217">+ Neuer Inhalt</button>'}</div></div><div class="admin-dashgrid217"><div><h3>Heutige Termine</h3>${todays.map(w=>`<div class="item"><div><strong>${esc(w.title)}</strong><div class="muted">${esc(w.start)} · ${esc(w.room||'')}</div></div></div>`).join('')||'<p class="muted">Heute keine Termine geplant.</p>'}</div><div><h3>Bildschirmvorschau</h3><select id="previewChoice213" style="margin-bottom:12px">${Object.keys(displayNames213).map(id=>`<option value="${id}" ${id===previewChoice213?'selected':''}>${displayNames213[id]}</option>`).join('')}</select><div class="admin-preview-frame218"><iframe title="Live-Vorschau (eigene Browserinstanz)" loading="lazy" src="${esc(previewUrl213(previewChoice213))}" class="admin-preview217"></iframe></div><p class="muted">Simulation der aktuellen Rotation, kein Livebild des LG.</p></div></div>`;
  overview.insertBefore(panel,overview.firstChild);
  const monitor=document.createElement('div');monitor.className='card';
  monitor.innerHTML='<div class="row"><h2>Display-Monitoring</h2><button data-release-all>Version für beide freigeben</button></div><p class="muted">Heartbeat zeigt die Erreichbarkeit der Anwendung, nicht die physische Bildausgabe.</p><div data-monitor-cards></div>';
- overview.insertBefore(monitor,panel.nextSibling);
+ $('#monitoring').innerHTML=''; $('#monitoring').appendChild(monitor);
+ const simple=document.createElement('div');simple.className='card simple-monitor232';simple.innerHTML='<h2>Empfangsmonitore</h2><div class="simple-monitor-list232">'+Object.keys(displayNames213).map(id=>'<div class="simple-monitor-entry232"><strong>'+displayNames213[id]+'</strong><span class="monitor-status22" data-simple-monitor="'+id+'">Wird geladen …</span></div>').join('')+'</div><p class="muted">Status der Verbindung, kein Livebild.</p>';overview.insertBefore(simple,panel.nextSibling);
+ 
  const monitorCards=[];
  ['doro60','doro64'].forEach(id=>{
    const card=document.createElement('div');card.className='card';card.style.marginTop='12px';
@@ -1114,14 +1138,62 @@ function enhanceAdmin217(){
  panel.querySelector('#previewChoice213').onchange=e=>{previewChoice213=e.target.value;fitPreview();preview.src=previewUrl213(previewChoice213);};
  fitPreview();
  if(typeof ResizeObserver!=='undefined'){if(window.wpsPreviewObserver218)window.wpsPreviewObserver218.disconnect();window.wpsPreviewObserver218=new ResizeObserver(fitPreview);window.wpsPreviewObserver218.observe(frame);}else{if(window.wpsPreviewFit218)window.removeEventListener('resize',window.wpsPreviewFit218);window.wpsPreviewFit218=fitPreview;window.addEventListener('resize',fitPreview);}
-$('#dashNew217').onclick=()=>welcomeForm();$('#dashContent217').onclick=()=>contentForm();
+$('#dashVisit230').onclick=()=>welcomeForm();$('#dashNew217').onclick=()=>welcomeForm(undefined,'Veranstaltung');if($('#dashContent217'))$('#dashContent217').onclick=()=>contentForm();
+ if(receptionMode) receptionLayout231(overview,panel,simple,day);
+ else {
+  renderDrafts237(); renderVisits239();
+  const terms=$('#drafts237'); if(terms) $('#welcomes').prepend(terms);
+  const header=$('#welcomes .card:not(#drafts237):not(#visitDrafts239)');
+  if(header){header.querySelector('h2').textContent='Bisherige Begrüßungen & Termine (Altbestand)';}
+  const search=header&&header.querySelector('.admin-search217');
+  if(search) search.oninput=()=>{const q=search.value.toLowerCase().trim();$('#welcomes').querySelectorAll('.item').forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q));if(q)header.querySelectorAll('details').forEach(d=>d.open=true);};
+ }
 }
+
+function receptionLayout231(overview,panel,simple,day){
+ const oldCards=Array.from(overview.children).filter(x=>x.classList.contains('cards'));
+ const instantCard=$('#instantText').closest('.card');
+ $('#instant').replaceChildren(instantCard);
+ const preview=panel.querySelector('.admin-dashgrid217').lastElementChild;
+ const previewCard=document.createElement('div');previewCard.className='card reception-preview231';previewCard.appendChild(preview);
+ const status=document.createElement('div');status.className='reception-status231';status.appendChild(simple);
+ simple.querySelector('h2').textContent='Empfangsmonitore';
+ const shortcuts=document.createElement('div');shortcuts.className='reception-shortcuts231';
+ shortcuts.innerHTML='<button data-quick="visit"><strong>+ Besucher begrüßen</strong><small>Gäste willkommen heißen</small></button><button data-quick="term"><strong>+ Neuer Termin</strong><small>Schulungen und Veranstaltungen</small></button><button data-quick="instant"><strong>Sofortmitteilung</strong><small>Information als Laufband anzeigen</small></button>';
+ shortcuts.querySelector('[data-quick="visit"]').onclick=()=>welcomeForm();shortcuts.querySelector('[data-quick="term"]').onclick=()=>welcomeForm(undefined,'Veranstaltung');shortcuts.querySelector('[data-quick="instant"]').onclick=()=>switchTab('instant');
+ const list=document.createElement('div');list.className='card reception-list231';
+ const all=upcoming();const todayRows=all.filter(w=>w.date<=day&&(w.endDate||w.date)>=day);const future=all.filter(w=>w.date>day);
+ function rows(items){return items.map(w=>'<div class="item"><div><strong>'+escapeHtml(w.title)+'</strong><div class="muted">'+escapeHtml(formatDate(w.date)+(w.endDate&&w.endDate!==w.date?' – '+formatDate(w.endDate):''))+' · '+escapeHtml(w.start||'')+' '+escapeHtml(w.room||'')+'</div></div></div>').join('')||'<p class="muted">Keine Termine geplant.</p>';}
+ list.innerHTML='<h2>Heute am Empfang</h2><p class="muted">'+escapeHtml(formatDate(day))+'</p>'+rows(todayRows)+'<h2 style="margin-top:24px">Kommende Termine</h2>'+rows(future.slice(0,8));
+ const grid=document.createElement('div');grid.className='reception-grid231';grid.append(list,previewCard);
+ overview.replaceChildren(status,shortcuts,grid);
+ const visits=$('#welcomes .card');const terms=visits.cloneNode(false);terms.innerHTML='<div class="row"><h2>Termine</h2><button id="termAdd231">+ Neuer Termin</button></div>';
+ $('#appointments').replaceChildren(terms);$('#termAdd231').onclick=()=>welcomeForm(undefined,'Veranstaltung');
+ visits.querySelector('h2').textContent='Begrüßungen';visits.querySelector('.row p').textContent='Besucher und Gäste willkommen heißen.';$('#welcomeAdd').textContent='+ Besucher begrüßen';
+ Array.from(visits.querySelectorAll('.admin-group217')).forEach(group=>{const copy=group.cloneNode(false);const heading=group.firstElementChild.cloneNode(true);copy.appendChild(heading);Array.from(group.querySelectorAll('.item')).forEach(row=>{const edit=row.querySelector('[data-edit-w]');const w=edit&&data.welcomes.find(x=>String(x.id)===edit.dataset.editW);if(w&&w.type!=='Besuch')copy.appendChild(row);});for(const g of [group,copy]){const n=g.querySelectorAll('.item').length;g.firstElementChild.textContent=g.firstElementChild.textContent.replace(/\s*\(\d+\)$/,'')+' ('+n+')';Array.from(g.querySelectorAll(':scope > p')).forEach(p=>p.remove());if(!n){const p=document.createElement('p');p.className='muted';p.textContent='Keine Elemente';g.appendChild(p);}}terms.appendChild(copy);});
+ renderDrafts237(); renderVisits239(); const search=visits.querySelector('.admin-search217');if(search){const t=search.cloneNode();terms.insertBefore(t,terms.children[1]);for(const pair of [[search,visits],[t,terms]])pair[0].oninput=()=>{const q=pair[0].value.toLowerCase().trim();pair[1].querySelectorAll('.item').forEach(r=>r.hidden=!!q&&!r.textContent.toLowerCase().includes(q));if(q)pair[1].querySelectorAll('details').forEach(d=>d.open=true);};}
+}
+
+let library233={items:[],term:'',visit:''};
+const fallback233='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><rect width="1280" height="720" fill="#153649"/><path d="M800 0L1280 480V720H900L420 240Z" fill="#087b8c"/><path d="M960 0L1280 320V0Z" fill="#36b9c4"/></svg>');
+async function loadLibrary233(){const rows=await api('app_state?select=data&id=eq.image_library');library233=rows.length?rows[0].data:{items:[],term:'',visit:''};renderLibrary233();}
+async function writeLibrary233(next){await api('app_state',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({id:'image_library',data:next,updated_at:new Date().toISOString()})});library233=next;renderLibrary233();toast('Bildbibliothek gespeichert');}
+function renderLibrary233(){const el=$('#library');if(!el)return;const esc=escapeHtml;el.innerHTML=`<div class="card"><h2>Bildbibliothek</h2><p class="muted">Vorbereitete Bildmotive für Termine und Kachel-Inhalte. Empfehlung: 1280 × 720 px, JPEG, 100–150 KB, möglichst unter 200 KB. Besucherbegrüßungen bleiben bildlos. Nur öffentliche HTTPS-Bildlinks verwenden.</p><div class="fields"><div class="field"><label>Standardmotiv für Termine</label><select id="libTerm">${libOptions233(library233.term)}</select></div></div><button id="libDefaults">Standardmotiv speichern</button></div><div class="card" style="margin-top:16px"><h2>Bild hinzufügen / bearbeiten</h2><form id="libForm"><input type="hidden" name="id"><div class="fields"><div class="field"><label>Bildname</label><input name="name" required></div><div class="field"><label>Bildlink (HTTPS)</label><input name="url" type="url" required></div></div><div class="row"><button type="button" class="secondary" id="libCheck">Bild prüfen</button><button type="submit">Speichern</button><button type="button" class="secondary" id="libCancel">Zurücksetzen</button></div><p id="libInfo" class="muted"></p><img id="libPreview" style="display:none;width:320px;max-width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px"></form></div><div class="card" style="margin-top:16px"><h2>Vorhandene Motive</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px">${library233.items.map((x,i)=>`<div style="border:1px solid #d5e1e6;border-radius:10px;padding:12px"><img data-lib-img="${i}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px"><h3>${esc(x.name)}</h3><p class="muted">${x.enabled?'Aktiv':'Deaktiviert'}</p><div class="actions"><button class="secondary" data-lib-edit="${i}">Bearbeiten</button><button class="secondary" data-lib-toggle="${i}">${x.enabled?'Deaktivieren':'Aktivieren'}</button><button class="secondary" data-lib-delete="${i}">Löschen</button></div></div>`).join('')||'<p class="muted">Noch keine Motive angelegt.</p>'}</div></div>`;
+const run=async fn=>{try{await fn()}catch(e){alert('Bildbibliothek: '+e.message)}};const form=$('#libForm');const copy=()=>JSON.parse(JSON.stringify(library233));const valid=u=>{try{return new URL(u).protocol==='https:'}catch(e){return false}};
+$('#libDefaults').onclick=()=>run(async()=>{const n=copy();n.term=$('#libTerm').value;await writeLibrary233(n)});
+$('#libCancel').onclick=()=>renderLibrary233();
+$('#libCheck').onclick=()=>run(async()=>{const u=form.elements.url.value.trim();if(!valid(u))throw Error('Bitte eine HTTPS-URL eingeben.');const img=$('#libPreview'),info=$('#libInfo');info.textContent='Bild wird geprüft …';img.style.display='block';img.onload=async()=>{img.onload=null;const w=img.naturalWidth,h=img.naturalHeight;info.textContent=w+' × '+h+' Pixel'+(w*h>1920*1080?' · Achtung: hohe Auflösung':'');try{const r=await fetch(u,{method:'HEAD',credentials:'omit'});const size=Number(r.headers.get('content-length'));info.textContent+=r.ok&&size>0?' · '+Math.round(size/1024)+' KB'+(size>300*1024?' · Achtung: großes Bild':''):' · Dateigröße nicht verfügbar';}catch(e){info.textContent+=' · Dateigröße wegen Serverfreigabe nicht prüfbar';}};img.onerror=()=>{img.onerror=null;img.onload=null;img.src=fallback233;info.textContent='Bild nicht erreichbar – Fallback angezeigt.'};img.src=u;});
+form.onsubmit=e=>{e.preventDefault();run(async()=>{const name=form.elements.name.value.trim(),url=form.elements.url.value.trim(),id=form.elements.id.value;if(!name||!valid(url))throw Error('Name und HTTPS-Bildlink erforderlich.');const n=copy(),old=n.items.find(x=>x.id===id);if(old){old.name=name;old.url=url}else n.items.push({id:crypto.randomUUID(),name,url,enabled:true});await writeLibrary233(n)})};
+el.querySelectorAll('[data-lib-img]').forEach(img=>{img.onerror=()=>{img.onerror=null;img.src=fallback233};const u=library233.items[Number(img.dataset.libImg)].url;img.src=valid(u)?u:fallback233});
+el.querySelectorAll('[data-lib-edit]').forEach(b=>b.onclick=()=>{const x=library233.items[Number(b.dataset.libEdit)];form.elements.id.value=x.id;form.elements.name.value=x.name;form.elements.url.value=x.url;form.scrollIntoView({block:'center'});$('#libCheck').click()});
+for(const action of ['toggle','delete'])el.querySelectorAll('[data-lib-'+action+']').forEach(b=>b.onclick=()=>run(async()=>{const n=copy(),i=Number(b.getAttribute('data-lib-'+action)),x=n.items[i];if(action==='delete'){if(!confirm('Motiv wirklich löschen?'))return;n.items.splice(i,1)}else x.enabled=!x.enabled;if(action==='delete'||!x.enabled){if(n.term===x.id)n.term='';if(n.visit===x.id)n.visit=''}await writeLibrary233(n)}));}
+function libOptions233(selected){return '<option value="">WPS Fallback</option>'+library233.items.filter(x=>x.enabled).map(x=>`<option value="${escapeHtml(x.id)}" ${x.id===selected?'selected':''}>${escapeHtml(x.name)}</option>`).join('')}
+
 const adminArchive217={};
 
-function admin() { var _a; document.body.className = ''; const receptionMode = !new URLSearchParams(location.search).has('admin'); $('#app').innerHTML = `<div class="shell"><aside class="side"><img src="assets/logo-dark.svg" alt="WPS"><div style="font-weight:700;padding:0 12px 15px">Welcome Manager <small style="color:#9dc4d0">2.2.1</small></div>${receptionMode ? nav('welcomes', 'Begrüßungen') : nav('overview', 'Dashboard') + nav('welcomes', 'Termine & Begrüßungen') + nav('contents', 'Inhalte & Medien') + nav('program', 'Display-Steuerung') + nav('settings', 'Einstellungen')}<div class="version">${receptionMode ? '<a class="mode-switch" href="?admin=1"><span class="mode-switch-icon">⚙</span><span>Zur Verwaltung</span><span class="mode-switch-arrow">→</span></a>' : '<a class="mode-switch" href="?reception=1"><span class="mode-switch-icon">⌂</span><span>Zur Empfangsansicht</span><span class="mode-switch-arrow">→</span></a>'}<div class="mode-version">Supabase verbunden · v2.2.1</div></div></aside><main class="main"><header class="head"><div><h1>WPS Welcome Manager</h1><div class="sub">${receptionMode ? 'Empfang · Begrüßungen einfach verwalten' : 'Digitaler Empfang · Produktivversion 2.2.1'}</div></div><div class="actions"><span class="wps-current-user" title="Aktuell angemeldetes Benutzerkonto"><span class="wps-current-user-dot" aria-hidden="true"></span><span>Angemeldet als <strong>${escapeHtml(((_a = session === null || session === void 0 ? void 0 : session.user) === null || _a === void 0 ? void 0 : _a.email) || 'WPS-Benutzer')}</strong></span></span><button class="secondary" id="changePassword">Passwort ändern</button><button class="secondary" id="logout">Abmelden</button><button class="secondary" id="openDisplay">↗ Bildschirmansicht öffnen</button><button id="addWelcomeTop">${receptionMode ? '+ Neue Begrüßung' : '+ Neuer Termin'}</button></div></header><section class="section active" id="overview"></section><section class="section" id="welcomes"></section><section class="section" id="contents"></section><section class="section" id="program"></section><section class="section" id="settings"></section></main></div>`; document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.tab)); $('#changePassword').onclick = changePasswordDialog; $('#logout').onclick = () => { session = null; localStorage.removeItem(SESSION_KEY); loginScreen(); }; $('#openDisplay').onclick = () => window.open(previewUrl213(previewChoice213), '_blank'); $('#addWelcomeTop').onclick = () => welcomeForm(); refresh(); if (receptionMode)
-    switchTab('welcomes'); }
+function admin() { var _a; document.body.className = ''; const receptionMode = !new URLSearchParams(location.search).has('verwaltung'); $('#app').innerHTML = `<div class="shell ${receptionMode?'reception231':''}"><aside class="side"><img src="assets/logo-dark.svg" alt="WPS"><div style="font-weight:700;padding:0 12px 15px">Welcome Manager <small style="color:#9dc4d0">2.4.0</small></div>${receptionMode ? nav('overview', 'Empfang') + nav('welcomes', 'Begrüßungen') + nav('appointments', 'Termine') + nav('instant', 'Sofortmitteilung') : nav('overview', 'Übersicht') + nav('welcomes', 'Begrüßungen & Termine') + nav('contents', 'Kachel-Inhalte & Medien') + nav('library', 'Bildbibliothek') + nav('program', 'Display-Steuerung') + nav('monitoring', 'Display-Monitoring') + nav('settings', 'Einstellungen')}<div class="version">${receptionMode ? '<a class="mode-switch" href="?verwaltung=1"><span class="mode-switch-icon">⚙</span><span>Zur Verwaltung</span><span class="mode-switch-arrow">→</span></a>' : '<a class="mode-switch" href="?admin=1"><span class="mode-switch-icon">⌂</span><span>Zur Empfangsansicht</span><span class="mode-switch-arrow">→</span></a>'}<div class="mode-version">Supabase verbunden · v2.4.0</div></div></aside><main class="main"><header class="head"><div><h1>WPS Welcome Manager</h1><div class="sub">${receptionMode ? 'Empfang · Begrüßungen, Termine und Sofortmitteilungen' : 'Digitaler Empfang · TEST 2.4.0'}</div></div><div class="actions"><span class="wps-current-user" title="Aktuell angemeldetes Benutzerkonto"><span class="wps-current-user-dot" aria-hidden="true"></span><span>Angemeldet als <strong>${escapeHtml(((_a = session === null || session === void 0 ? void 0 : session.user) === null || _a === void 0 ? void 0 : _a.email) || 'WPS-Benutzer')}</strong></span></span><button class="secondary" id="changePassword">Passwort ändern</button><button class="secondary" id="logout">Abmelden</button><button class="secondary" id="openDisplay">↗ Bildschirmansicht öffnen</button><button id="addWelcomeTop">${receptionMode ? '+ Neue Begrüßung' : '+ Neuer Termin'}</button></div></header><section class="section active" id="overview"></section><section class="section" id="welcomes"></section><section class="section" id="appointments"></section><section class="section" id="instant"></section><section class="section" id="contents"></section><section class="section" id="program"></section><section class="section" id="monitoring"></section><section class="section" id="library"></section><section class="section" id="settings"></section></main></div>`; document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => switchTab(b.dataset.tab)); $('#changePassword').onclick = changePasswordDialog; $('#logout').onclick = () => { session = null; localStorage.removeItem(SESSION_KEY); loginScreen(); }; $('#openDisplay').onclick = () => window.open(previewUrl213(previewChoice213), '_blank'); $('#addWelcomeTop').onclick = () => receptionMode ? welcomeForm() : termForm237(); refresh(); switchTab(new URLSearchParams(location.search).get('tab') || 'overview'); }
 ;
-function switchTab(tab) { document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab)); document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === tab)); }
+function switchTab(tab) { const allowed = Array.from(document.querySelectorAll('[data-tab]')).map(b=>b.dataset.tab); if(!allowed.includes(tab)) tab='overview'; const pageUrl=new URL(location.href); if(tab==='overview') pageUrl.searchParams.delete('tab'); else pageUrl.searchParams.set('tab',tab); history.replaceState(null,'',pageUrl.href); if(tab==='library'){ $('#library').innerHTML='<div class="card">Bildbibliothek wird geladen …</div>';loadLibrary233().catch(e=>{$('#library').textContent='Bildbibliothek konnte nicht geladen werden: '+e.message;}); } document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab)); document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === tab)); }
 ;
 function instantBerlinParts(epoch) {
     return new Date(epoch + wpsBerlinOffsetMinutes(epoch)*60000);
@@ -1154,10 +1226,10 @@ function refresh() { var _a, _b, _c, _d, _e, _f, _g, _h; if (document.body.class
 } }); $('#contents').innerHTML = `<div class="card"><div class="row"><div><h2>Inhalte & Medien</h2><p class="muted">Textkarten sowie Bilder und Videos über öffentliche HTTPS-URLs</p></div><button id="contentAdd">+ Inhalt hinzufügen</button></div>${data.contents.map(c => `<div class="item"><div><strong>${escapeHtml(c.title)}</strong> <span class="tag">${escapeHtml(c.kind)}</span><div class="muted">${c.displayMode === 'fullscreen' ? 'Vollbild' : 'Dashboard-Kachel'} · ${c.duration} Sekunden · ${c.enabled ? 'Aktiv' : 'Deaktiviert'} · ${targetLabel213(c)}${c.showInTermList ? ' · Terminliste: Ja' : ''}</div></div><div class="actions"><button class="secondary" data-edit-c="${c.id}">Bearbeiten</button><button class="secondary" data-toggle-c="${c.id}">${c.enabled ? 'Deaktivieren' : 'Aktivieren'}</button><button class="danger" data-del-c="${c.id}">Löschen</button></div></div>`).join('')}</div><div class="help">Medien können vorerst über öffentliche HTTPS-Adressen eingebunden werden. Der sichere Medienupload folgt in einem weiteren Schritt.</div>`; $('#contentAdd').onclick = () => contentForm(); document.querySelectorAll('[data-edit-c]').forEach(b => b.onclick = () => contentForm(data.contents.find(x => x.id === b.dataset.editC))); document.querySelectorAll('[data-toggle-c]').forEach(b => b.onclick = () => { let c = data.contents.find(x => x.id === b.dataset.toggleC); c.enabled = !c.enabled; save(); }); document.querySelectorAll('[data-del-c]').forEach(b => b.onclick = () => { if (confirm('Inhalt wirklich löschen?')) {
     data.contents = data.contents.filter(x => x.id !== b.dataset.delC);
     save();
-} }); $('#program').innerHTML = renderProgramOverview(); $('#previewDisplay').onclick = () => window.open(location.pathname + '?display=1', '_blank'); $('#settings').innerHTML = `<div class="card"><h2>Einstellungen</h2><div class="fields"><div class="field"><label>Bildschirmlayout</label><select id="layout"><option value="full">Vollbildrotation</option><option value="dashboard">Klassisches Dashboard</option><option value="tiles">Neues Kachel-Dashboard (Standard)</option></select></div><div class="field"><label>Farbwelt</label><select id="theme"><option value="light">Hell – luftiges Dashboard</option><option value="dark">Dunkel – WPS-Nachtblau</option></select></div><div class="field"><label>Wetter in Hamburg</label><select id="weather"><option value="yes">Aktiv (Open-Meteo)</option><option value="no">Ausblenden</option></select></div><div class="field"><label>Standard-Anzeigedauer (Sekunden)</label><input id="duration" type="number" min="5" max="120" value="${data.settings.defaultDuration}"></div><div class="field"><label>Sanfter Übergang (Sekunden)</label><input id="transitionDuration" type="number" min="0.5" max="2" step="0.1" value="${(_a = data.settings.transitionDuration) !== null && _a !== void 0 ? _a : 1.2}"></div><div class="field"><label>Dashboard-Beiträge bis zum nächsten Vollbild</label><input id="tilesPerFullscreen" type="number" min="1" max="10" step="1" value="${Math.max(1, Math.min(10, Number(data.settings.tilesPerFullscreen) || 3))}"><small>Standard: 3 · Bei wenigen Kachelbeiträgen werden diese wiederholt.</small></div><div class="field"><label>Begrüßung vor Beginn (Minuten)</label><input id="before" type="number" min="0" max="480" value="${data.settings.welcomeBefore}"></div><div class="field"><label>Begrüßung nach Beginn (Minuten)</label><input id="after" type="number" min="0" max="480" value="${data.settings.welcomeAfter}"></div><div class="field full"><h3 style="margin:8px 0 4px">Tageszeitbegrüßungen</h3><p class="muted">Die Texte werden im Kachel-Dashboard in einer Zeile angezeigt, sofern genügend Platz vorhanden ist.</p></div><div class="field full"><label>Morgens</label><input id="greetingMorning" maxlength="120" value="${escapeHtml(((_b = data.settings.greetings) === null || _b === void 0 ? void 0 : _b.morning) || 'Guten Morgen, schön, dass Sie da sind.')}"></div><div class="field full"><label>Tagsüber</label><input id="greetingDay" maxlength="120" value="${escapeHtml(((_c = data.settings.greetings) === null || _c === void 0 ? void 0 : _c.day) || 'Guten Tag, herzlich willkommen bei WPS.')}"></div><div class="field full"><label>Abends</label><input id="greetingEvening" maxlength="120" value="${escapeHtml(((_d = data.settings.greetings) === null || _d === void 0 ? void 0 : _d.evening) || 'Guten Abend, wir freuen uns auf Sie.')}"></div><div class="field"><label>Morgen endet um (Uhr)</label><input id="morningEnd" type="number" min="1" max="22" value="${(_f = (_e = data.settings.greetingTimes) === null || _e === void 0 ? void 0 : _e.morningEnd) !== null && _f !== void 0 ? _f : 11}"></div><div class="field"><label>Tag endet um (Uhr)</label><input id="dayEnd" type="number" min="2" max="23" value="${(_h = (_g = data.settings.greetingTimes) === null || _g === void 0 ? void 0 : _g.dayEnd) !== null && _h !== void 0 ? _h : 18}"></div><div class="field full"><label class="toggle"><input id="clock" type="checkbox" ${data.settings.showClock ? 'checked' : ''}> Uhrzeit auf dem Monitor anzeigen</label></div></div><div class="toolbar"><button id="saveSettings">Einstellungen speichern</button><button class="secondary" id="export">Daten exportieren (JSON)</button><button class="secondary" id="import">Daten importieren (JSON)</button><input type="file" accept="application/json" id="importFile" hidden><button class="danger" id="reset">Demo zurücksetzen</button></div></div>`; $('#layout').value = data.settings.layout || 'tiles'; $('#theme').value = data.settings.theme || 'light'; $('#weather').value = data.settings.weather === false ? 'no' : 'yes'; $('#saveSettings').onclick = () => { const morningEnd = Number($('#morningEnd').value), dayEnd = Number($('#dayEnd').value); if (!(morningEnd >= 1 && morningEnd <= 22 && dayEnd > morningEnd && dayEnd <= 23)) {
+} }); $('#program').innerHTML = renderProgramOverview(); $('#previewDisplay').onclick = () => window.open(location.pathname + '?display=1', '_blank'); $('#settings').innerHTML = `<div class="card"><h2>Einstellungen</h2><div class="fields"><div class="field"><label>Bildschirmlayout</label><select id="layout"><option value="full">Vollbildrotation</option><option value="dashboard">Klassisches Dashboard</option><option value="tiles">Neues Kachel-Dashboard (Standard)</option></select></div><div class="field"><label>Farbwelt</label><select id="theme"><option value="light">Hell – luftiges Dashboard</option><option value="dark">Dunkel – WPS-Nachtblau</option></select></div><div class="field"><label>Wetter in Hamburg</label><select id="weather"><option value="yes">Aktiv (Open-Meteo)</option><option value="no">Ausblenden</option></select></div><div class="field"><label>Standard-Anzeigedauer (Sekunden)</label><input id="duration" type="number" min="5" max="120" value="${data.settings.defaultDuration}"></div><div class="field"><label>Sanfter Übergang (Sekunden)</label><input id="transitionDuration" type="number" min="0.5" max="2" step="0.1" value="${(_a = data.settings.transitionDuration) !== null && _a !== void 0 ? _a : 1.2}"></div><div class="field"><label>Dashboard-Beiträge bis zum nächsten Vollbild</label><input id="tilesPerFullscreen" type="number" min="1" max="10" step="1" value="${Math.max(1, Math.min(10, Number(data.settings.tilesPerFullscreen) || 3))}"><small>Standard: 3 · Bei wenigen Kachelbeiträgen werden diese wiederholt.</small></div><div class="field"><label>Begrüßung vor Beginn (Minuten)</label><input id="before" type="number" min="0" max="480" value="${data.settings.welcomeBefore}"></div><div class="field"><label>Begrüßung nach Beginn (Minuten)</label><input id="after" type="number" min="0" max="480" value="${data.settings.welcomeAfter}"></div><div class="field full"><h3>Agenda-Steuerung</h3></div><div class="field"><label>Agenda vor Beginn (Minuten)</label><input id="agendaBefore312" type="number" min="0" max="480" value="${agendaSetting312('agendaBefore',30,0,480)}"></div><div class="field"><label>Agenda nach Ende (Minuten)</label><input id="agendaAfter312" type="number" min="0" max="480" value="${agendaSetting312('agendaAfter',30,0,480)}"></div><div class="field"><label>Wechsel paralleler Agenden (Sekunden)</label><input id="agendaInterval312" type="number" min="5" max="120" value="${agendaSetting312('agendaInterval',12,5,120)}"></div><div class="field full"><h3 style="margin:8px 0 4px">Tageszeitbegrüßungen</h3><p class="muted">Die Texte werden im Kachel-Dashboard in einer Zeile angezeigt, sofern genügend Platz vorhanden ist.</p></div><div class="field full"><label>Morgens</label><input id="greetingMorning" maxlength="120" value="${escapeHtml(((_b = data.settings.greetings) === null || _b === void 0 ? void 0 : _b.morning) || 'Guten Morgen, schön, dass Sie da sind.')}"></div><div class="field full"><label>Tagsüber</label><input id="greetingDay" maxlength="120" value="${escapeHtml(((_c = data.settings.greetings) === null || _c === void 0 ? void 0 : _c.day) || 'Guten Tag, herzlich willkommen bei WPS.')}"></div><div class="field full"><label>Abends</label><input id="greetingEvening" maxlength="120" value="${escapeHtml(((_d = data.settings.greetings) === null || _d === void 0 ? void 0 : _d.evening) || 'Guten Abend, wir freuen uns auf Sie.')}"></div><div class="field"><label>Morgen endet um (Uhr)</label><input id="morningEnd" type="number" min="1" max="22" value="${(_f = (_e = data.settings.greetingTimes) === null || _e === void 0 ? void 0 : _e.morningEnd) !== null && _f !== void 0 ? _f : 11}"></div><div class="field"><label>Tag endet um (Uhr)</label><input id="dayEnd" type="number" min="2" max="23" value="${(_h = (_g = data.settings.greetingTimes) === null || _g === void 0 ? void 0 : _g.dayEnd) !== null && _h !== void 0 ? _h : 18}"></div><div class="field full"><label class="toggle"><input id="clock" type="checkbox" ${data.settings.showClock ? 'checked' : ''}> Uhrzeit auf dem Monitor anzeigen</label></div></div><div class="toolbar"><button id="saveSettings">Einstellungen speichern</button><button class="secondary" id="export">Daten exportieren (JSON)</button><button class="secondary" id="import">Daten importieren (JSON)</button><input type="file" accept="application/json" id="importFile" hidden><button class="danger" id="reset">Demo zurücksetzen</button></div></div>`; $('#layout').value = data.settings.layout || 'tiles'; $('#theme').value = data.settings.theme || 'light'; $('#weather').value = data.settings.weather === false ? 'no' : 'yes'; $('#saveSettings').onclick = () => { const morningEnd = Number($('#morningEnd').value), dayEnd = Number($('#dayEnd').value); if (!(morningEnd >= 1 && morningEnd <= 22 && dayEnd > morningEnd && dayEnd <= 23)) {
     alert('Bitte gültige Wechselzeiten wählen: Morgen vor Tag, jeweils zwischen 1 und 23 Uhr.');
     return;
-} data.settings = { greetings: { morning: $('#greetingMorning').value.trim() || 'Guten Morgen, schön, dass Sie da sind.', day: $('#greetingDay').value.trim() || 'Guten Tag, herzlich willkommen bei WPS.', evening: $('#greetingEvening').value.trim() || 'Guten Abend, wir freuen uns auf Sie.' }, greetingTimes: { morningEnd, dayEnd }, layout: $('#layout').value, theme: $('#theme').value, weather: $('#weather').value === 'yes', defaultDuration: Math.max(5, Math.min(120, +$('#duration').value || 12)), transitionDuration: Math.max(0.5, Math.min(2, Number($('#transitionDuration').value) || 1.2)), tilesPerFullscreen: Math.max(1, Math.min(10, Math.round(Number($('#tilesPerFullscreen').value) || 3))), welcomeBefore: Math.max(0, +$('#before').value || 0), welcomeAfter: Math.max(0, +$('#after').value || 0), showClock: $('#clock').checked }; save(); toast('Einstellungen gespeichert'); }; $('#export').onclick = () => { let a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); a.download = 'wps-welcome-manager-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }; $('#import').onclick = () => $('#importFile').click(); $('#importFile').onchange = async (e) => { try {
+} data.settings = { greetings: { morning: $('#greetingMorning').value.trim() || 'Guten Morgen, schön, dass Sie da sind.', day: $('#greetingDay').value.trim() || 'Guten Tag, herzlich willkommen bei WPS.', evening: $('#greetingEvening').value.trim() || 'Guten Abend, wir freuen uns auf Sie.' }, greetingTimes: { morningEnd, dayEnd }, layout: $('#layout').value, theme: $('#theme').value, weather: $('#weather').value === 'yes', defaultDuration: Math.max(5, Math.min(120, +$('#duration').value || 12)), transitionDuration: Math.max(0.5, Math.min(2, Number($('#transitionDuration').value) || 1.2)), tilesPerFullscreen: Math.max(1, Math.min(10, Math.round(Number($('#tilesPerFullscreen').value) || 3))), welcomeBefore: Math.max(0, +$('#before').value || 0), welcomeAfter: Math.max(0, +$('#after').value || 0), agendaBefore: Math.max(0,Math.min(480,Math.round(Number($('#agendaBefore312').value)||0))), agendaAfter: Math.max(0,Math.min(480,Math.round(Number($('#agendaAfter312').value)||0))), agendaInterval: Math.max(5,Math.min(120,Math.round(Number($('#agendaInterval312').value)||12))), showClock: $('#clock').checked }; save(); toast('Einstellungen gespeichert'); }; $('#export').onclick = () => { let a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); a.download = 'wps-welcome-manager-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }; $('#import').onclick = () => $('#importFile').click(); $('#importFile').onchange = async (e) => { try {
     let x = JSON.parse(await e.target.files[0].text());
     if (!x.settings || !Array.isArray(x.welcomes) || !Array.isArray(x.contents))
         throw Error('Ungültige Struktur');
@@ -1195,10 +1267,58 @@ function closeModal() { $('#modal').classList.remove('open'); }
 $('#modal').onclick = e => { if (e.target.id === 'modal')
     closeModal(); };
 function field(name, label, value = '', type = 'text', extra = '') { return `<div class="field"><label>${label}</label><input name="${name}" type="${type}" value="${escapeHtml(value)}" ${extra}></div>`; }
-function welcomeForm(w) {
+
+// Isolated browser-local trial: never written to the production database.
+var central2310 = {test_terms:[],test_visitors:[]};
+var centralBusy2310 = false;
+async function readCentral2310(){
+ if(!session) throw Error('Bitte anmelden');
+ const rows=await api('welcomes?select=id,data,updated_at');
+ central2310={test_terms:rows.filter(r=>r.data.recordType==='term').map(r=>r.data),test_visitors:rows.filter(r=>r.data.recordType==='visitor').map(r=>r.data)};
+ return rows;
+}
+async function changeCentral2310(id,item,removeId){
+ if(centralBusy2310)return; centralBusy2310=true;
+ try{const type=id==='test_terms'?'term':'visitor';const key=item?item.id:removeId;const rows=await readCentral2310();const row=rows.find(r=>r.id===key);if(row&&row.data.recordType!==type)throw Error('Datensatztyp stimmt nicht');
+ const path='welcomes?id=eq.'+encodeURIComponent(key)+(row?'&updated_at=eq.'+encodeURIComponent(row.updated_at):'');
+ if(item){const payload={data:{...item,recordType:type},updated_at:new Date().toISOString()};const result=await api(row?path:'welcomes',{method:row?'PATCH':'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(row?payload:{id:key,...payload})});if(!result||result.length!==1)throw Error('Speicherkonflikt');}
+ else if(row){const result=await api(path,{method:'DELETE',headers:{Prefer:'return=representation'}});if(!result||result.length!==1)throw Error('Löschkonflikt');}
+ await readCentral2310();closeModal();refresh();toast('In Supabase gespeichert');
+ }catch(e){alert('Speicherung fehlgeschlagen: '+e.message);}finally{centralBusy2310=false;}
+}
+function drafts237(){return central2310.test_terms}
+function draftPreview237(){return true}
+function draftContents237(){if(!draftPreview237())return [];const day=isoDay(wpsBerlinNow());const screen=new URLSearchParams(location.search).get('screen');return drafts237().filter(x=>x.enabled&&x.eventDate>=day&&(!screen||targets213(x).includes(screen)))}
+function renderDrafts237(){const el=$('#appointments');if(!el)return;const old=el.querySelector('#drafts237');if(old)old.remove();const card=document.createElement('div');card.id='drafts237';card.className='card';card.style.marginTop='16px';card.innerHTML='<h2>Neue Termine</h2><p class="muted">Zentral in Supabase gespeichert.</p>'+drafts237().map(x=>`<div class="item"><div><strong>${escapeHtml(x.title)}</strong><div class="muted">${escapeHtml(formatDate(x.firstDate))}${x.firstDate!==x.eventDate?' – '+escapeHtml(formatDate(x.eventDate)):''} · ${escapeHtml(x.eventTime)}–${escapeHtml(x.endTime)} · ${!x.enabled?'Deaktiviert':x.eventDate<isoDay(wpsBerlinNow())?'Abgelaufen':'Aktiv'}</div></div><div class="actions"><button class="secondary" data-draft-edit="${escapeHtml(x.id)}">Bearbeiten</button><button class="secondary" data-draft-delete="${escapeHtml(x.id)}">Löschen</button></div></div>`).join('');el.prepend(card);card.querySelectorAll('[data-draft-edit]').forEach(b=>b.onclick=()=>termForm237(drafts237().find(x=>x.id===b.dataset.draftEdit)));card.querySelectorAll('[data-draft-delete]').forEach(b=>b.onclick=()=>{if(confirm('Termin löschen?')){changeCentral2310('test_terms',null,b.dataset.draftDelete);}})}
+async function termForm237(existing){try{await loadLibrary233()}catch(e){alert('Bildbibliothek konnte nicht geladen werden: '+e.message);return}const w=existing||{firstDate:isoDay(wpsBerlinNow()),eventDate:isoDay(wpsBerlinNow()),eventTime:'09:00',endTime:'17:00',eyebrow:'',title:'',subtitle:'',eventLocation:'',qr:'',enabled:true,libraryId:library233.term||''};const motifs=library233.items.filter(x=>x.enabled);modal(`<h2>${existing?'Termin bearbeiten':'Neuen Termin anlegen'}</h2><p class="muted">Zentrale Speicherung in Supabase.</p><form><div class="fields">${field('eyebrow','Topline',w.eyebrow)}<div class="field full"><label>Headline</label><textarea name="title" rows="2" required>${escapeHtml(w.title)}</textarea></div>${field('subtitle','Subline',w.subtitle)}${field('firstDate','Erster Tag',w.firstDate,'date')}${field('eventDate','Letzter Tag',w.eventDate,'date')}${field('eventTime','Täglicher Beginn',w.eventTime,'time')}${field('endTime','Tägliches Ende',w.endTime,'time')}${field('eventLocation','Raum / Ort (optional)',w.eventLocation)}<div class="field full"><label>Bildmotiv</label><select name="libraryId">${libOptions233(w.libraryId)}</select><img id="termImage237" alt="Bildvorschau" style="width:240px;max-width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-top:12px"></div>${field('qr','QR-Code-Link (optional)',w.qr,'url')}${displayFields213(w)}<div class="field full"><label class="toggle"><input type="checkbox" name="enabled" ${w.enabled?'checked':''}> Termin aktiv</label><p class="muted">Automatische Vollbildrotation ab Speicherung bis zum letzten Tag. Bei einer Agenda erfolgt automatisch die Daueranzeige im gewählten Zeitfenster.</p></div><div class="field full" id="agenda238"></div></div><div class="toolbar"><button type="submit">Termin speichern</button><button type="button" class="secondary" data-close>Abbrechen</button></div></form>`,f=>{const title=String(f.get('title')||'').trim(),firstDate=f.get('firstDate'),eventDate=f.get('eventDate'),eventTime=f.get('eventTime'),endTime=f.get('endTime'),displays=selected213(f),qr=String(f.get('qr')||'').trim();if(!title||!firstDate||!eventDate||eventDate<firstDate||!eventTime||!endTime||endTime<=eventTime||!displays.length||qr&&!/^https:\/\//.test(qr)){alert('Bitte Titel, gültige Daten und Uhrzeiten, mindestens ein Display und ggf. einen HTTPS-QR-Link angeben.');return}const libraryId=f.get('libraryId'),m=motifs.find(x=>x.id===libraryId);const agendaDays=collect238();if(!agendaDays)return;const obj={agendaDays,id:w.id||'draft-'+uid(),kind:'image',displayMode:'fullscreen',duration:12,title,eyebrow:f.get('eyebrow'),subtitle:f.get('subtitle'),firstDate,eventDate,eventTime,endTime,eventLocation:f.get('eventLocation'),qr,displays,enabled:f.has('enabled'),libraryId,media:m?m.url:fallback233,showEventDate:true,showEventLocation:true,showInTermList:true};changeCentral2310('test_terms',obj)});const form=$('#modalContent form'),img=$('#termImage237');const update=()=>{const m=motifs.find(x=>x.id===form.elements.libraryId.value);img.onerror=()=>{img.onerror=null;img.src=fallback233};img.src=m?m.url:fallback233};form.elements.libraryId.onchange=update;form.elements.firstDate.onchange=()=>{if(form.elements.eventDate.value<form.elements.firstDate.value)form.elements.eventDate.value=form.elements.firstDate.value};update();init238(form,w)}
+
+
+let collect238=()=>({});
+function agendaSetting312(key, fallback, min, max){const raw=data.settings[key];const n=raw==null||raw===''?fallback:Number(raw);return Number.isFinite(n)?Math.max(min,Math.min(max,Math.round(n))):fallback;}
+function agendaTime312(time,offset){const parts=time.split(':').map(Number);const m=Math.max(0,Math.min(1439,parts[0]*60+parts[1]+offset));return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');}
+function init238(form,w){
+ const host=$('#agenda238');let saved=JSON.parse(JSON.stringify(w.agendaDays||{}));
+ host.innerHTML='<label class="toggle"><input type="checkbox" id="agendaOn238"> Agenda hinzufügen</label><div id="agendaDays238"></div>';
+ const on=$('#agendaOn238'), area=$('#agendaDays238');on.checked=Object.keys(saved).length>0;
+ function capture(){area.querySelectorAll('[data-day238]').forEach(el=>{saved[el.dataset.day238]={custom:el.querySelector('.custom238').checked,from:el.querySelector('.from238').value,to:el.querySelector('.to238').value,rows:Array.from(el.querySelectorAll('.agenda-edit-row')).map(r=>({time:r.querySelector('input[type=time]').value,title:r.querySelector('input[type=text]').value}))}})}
+ function row(r){return `<div class="agenda-edit-row"><input type="time" value="${escapeHtml(r.time||'')}"><input type="text" placeholder="Programmpunkt" value="${escapeHtml(r.title||'')}"><button type="button" class="secondary remove238">Entfernen</button></div>`}
+ function render(){area.innerHTML='';if(!on.checked)return;const first=form.elements.firstDate.value,last=form.elements.eventDate.value;let d=new Date(first+'T12:00:00');let count=0;while(!isNaN(d)&&isoDay(d)<=last&&count<366){const key=isoDay(d),v=saved[key]||{rows:[],custom:false};const el=document.createElement('details');el.className='wps-advanced';el.dataset.day238=key;el.open=count===0;el.innerHTML=`<summary>Tag ${count+1} · ${formatDate(key)}</summary><div style="padding:12px 0"><label class="toggle"><input type="checkbox" class="custom238" ${v.custom?'checked':''}> Individuelle Anzeigezeiten</label><p class="muted">Standard: ${agendaSetting312("agendaBefore",30,0,480)} Minuten vor Beginn bis ${agendaSetting312("agendaAfter",30,0,480)} Minuten nach Ende.</p><div class="fields"><div class="field"><label>Anzeige ab</label><input type="time" class="from238" value="${escapeHtml(v.custom&&v.from?v.from:agendaTime312(form.elements.eventTime.value,-agendaSetting312('agendaBefore',30,0,480)))}" ${v.custom?'':'disabled'}></div><div class="field"><label>Anzeige bis</label><input type="time" class="to238" value="${escapeHtml(v.custom&&v.to?v.to:agendaTime312(form.elements.endTime.value,agendaSetting312('agendaAfter',30,0,480)))}" ${v.custom?'':'disabled'}></div></div><div class="rows238">${v.rows.map(row).join('')}</div><div class="toolbar" style="margin-top:12px"><button type="button" class="secondary add238">+ Programmpunkt</button>${count?'<button type="button" class="secondary copy238">Agenda vom Vortag übernehmen</button>':''}</div></div>`;area.append(el);el.querySelector('.custom238').onchange=e=>{el.querySelector('.from238').disabled=!e.target.checked;el.querySelector('.to238').disabled=!e.target.checked;if(!e.target.checked){el.querySelector('.from238').value=agendaTime312(form.elements.eventTime.value,-agendaSetting312('agendaBefore',30,0,480));el.querySelector('.to238').value=agendaTime312(form.elements.endTime.value,agendaSetting312('agendaAfter',30,0,480));}};el.onclick=e=>{if(e.target.classList.contains('remove238'))e.target.closest('.agenda-edit-row').remove();if(e.target.classList.contains('add238'))el.querySelector('.rows238').insertAdjacentHTML('beforeend',row({}));if(e.target.classList.contains('copy238')){capture();const prev=el.previousElementSibling;if(prev)el.querySelector('.rows238').innerHTML=saved[prev.dataset.day238].rows.map(row).join('')}};d.setDate(d.getDate()+1);count++}}
+ on.onchange=()=>{capture();render()};['firstDate','eventDate','eventTime','endTime'].forEach(n=>form.elements[n].addEventListener('change',()=>{capture();render()}));render();
+ collect238=()=>{if(!on.checked)return {};capture();const result={};for(const el of area.querySelectorAll('[data-day238]')){const k=el.dataset.day238,v=saved[k];if(v.custom&&(!v.from||!v.to||v.from>=v.to)){alert('Ungültiger Anzeigezeitraum: '+formatDate(k));return null}if(v.rows.some(r=>!r.time||!r.title.trim())){alert('Bitte alle Programmpunkte vollständig ausfüllen.');return null}if(v.rows.length)result[k]=v;}return result};
+}
+function draftAgendas238(now){const day=isoDay(now);return draftContents237().filter(x=>x.firstDate<=day&&x.agendaDays&&x.agendaDays[day]).map(x=>{const a=x.agendaDays[day],start=new Date(day+'T'+x.eventTime+':00'),end=new Date(day+'T'+x.endTime+':00'),from=a.custom?new Date(day+'T'+a.from+':00'):new Date(start.getTime()-agendaSetting312("agendaBefore",30,0,480)*60000),to=a.custom?new Date(day+'T'+a.to+':00'):new Date(end.getTime()+agendaSetting312("agendaAfter",30,0,480)*60000);if(now<from||now>=to)return null;return {id:'agenda-'+x.id+'-'+day,kind:'agenda',welcome:{id:x.id,date:day,start:x.eventTime,end:x.endTime,title:x.title,subtitle:x.subtitle,room:x.eventLocation,agenda:a.rows,qr:x.qr},title:x.title,subtitle:x.subtitle,duration:12}}).filter(Boolean)}
+
+function visits239(){return central2310.test_visitors}
+function visibleWelcomes239(){const screen=new URLSearchParams(location.search).get('screen');return data.welcomes.concat(draftPreview237()?visits239().filter(w=>!screen||targets213(w).includes(screen)):[])}
+function renderVisits239(){const el=$('#welcomes');if(!el)return;const old=$('#visitDrafts239');if(old)old.remove();const card=document.createElement('div');card.className='card';card.id='visitDrafts239';card.style.marginTop='16px';card.innerHTML='<h2>Besucherbegrüßungen</h2><p class="muted">Zentral in Supabase gespeichert.</p>'+visits239().map(w=>`<div class="item"><div><strong>${escapeHtml(w.title)}</strong><div class="muted">${escapeHtml(w.date)} · ${escapeHtml(w.start)} · ${!w.enabled?'Deaktiviert':w.date<isoDay(wpsBerlinNow())?'Abgelaufen':'Aktiv'}</div></div><div class="actions"><button class="secondary" data-ve="${escapeHtml(w.id)}">Bearbeiten</button><button class="secondary" data-vd="${escapeHtml(w.id)}">Löschen</button></div></div>`).join('');el.appendChild(card);card.querySelectorAll('[data-ve]').forEach(b=>b.onclick=()=>visitForm239(visits239().find(w=>w.id===b.dataset.ve)));card.querySelectorAll('[data-vd]').forEach(b=>b.onclick=()=>{if(confirm('Begrüßung löschen?')){changeCentral2310('test_visitors',null,b.dataset.vd)}})}
+function visitForm239(existing){const w=existing||{date:isoDay(wpsBerlinNow()),start:'09:00',eyebrow:'WIR BEGRÜSSEN',subtitle:'Herzlich willkommen bei der WPS!',names:[''],company:'',companyOnly:false,enabled:true};let names=(w.names||[w.title||'']).slice();modal(`<h2>${existing?'Begrüßung bearbeiten':'Besucher begrüßen'}</h2><p class="muted">Zentrale Speicherung in Supabase.</p><form><div class="fields">${field('eyebrow','Topline',w.eyebrow)}${field('company','Unternehmen / Gruppe (optional)',w.company)}<div class="field full"><label class="toggle"><input type="checkbox" name="companyOnly" ${w.companyOnly?'checked':''}> Unternehmen oder Gruppe statt Namen begrüßen</label></div><div class="field full" id="names239"></div>${field('subtitle','Subline',w.subtitle)}${field('date','Datum',w.date,'date')}${field('start','Ankunftszeit',w.start,'time')}<div class="field full"><label class="toggle"><input type="checkbox" name="custom" ${w.custom?'checked':''}> Individueller Anzeigezeitraum</label><p class="muted" id="standard239"></p></div><div class="field full" id="times239"><div class="fields">${field('from','Anzeige ab',w.from||'08:30','time')}${field('to','Anzeige bis',w.to||'09:30','time')}</div></div>${displayFields213(w)}<div class="field full"><label class="toggle"><input type="checkbox" name="enabled" ${w.enabled?'checked':''}> Begrüßung aktiv</label></div><div class="field full"><div class="card" style="text-align:center;background:#eef5f7"><p id="vpTop239"></p><h2 id="vpTitle239" style="white-space:pre-line"></h2><p id="vpSub239"></p></div></div></div><div class="toolbar"><button type="submit">Begrüßung speichern</button><button type="button" class="secondary" data-close>Abbrechen</button></div></form>`,f=>{const company=String(f.get('company')||'').trim(),companyOnly=f.has('companyOnly'),clean=names.map(n=>n.trim()).filter(Boolean),title=companyOnly?company:clean.join('\n'),date=f.get('date'),start=f.get('start'),custom=f.has('custom'),from=f.get('from'),to=f.get('to'),displays=selected213(f);if(!title||!date||!start||!displays.length||custom&&(!from||!to||from>=to)){alert('Bitte Namen oder Unternehmen, Datum, Uhrzeit, gültigen Anzeigezeitraum und Display auswählen.');return}const obj={id:w.id||'visit-draft-'+uid(),type:'Besuch',title,names:clean,company,companyOnly,eyebrow:f.get('eyebrow'),subtitle:f.get('subtitle'),date,start,custom,from,to,displays,enabled:f.has('enabled'),fullscreen:true,showInDashboard:true};changeCentral2310('test_visitors',obj)});const form=$('#modalContent form');const update=()=>{const group=form.elements.companyOnly.checked;$('#names239').hidden=group;$('#times239').hidden=!form.elements.custom.checked;$('#standard239').textContent='Standard: '+((data.settings.welcomeBefore!=null?data.settings.welcomeBefore:60))+' Minuten vor bis '+((data.settings.welcomeAfter!=null?data.settings.welcomeAfter:30))+' Minuten nach Ankunft.';$('#vpTop239').textContent=form.elements.eyebrow.value;$('#vpTitle239').textContent=group?form.elements.company.value:names.filter(n=>n.trim()).join('\n');$('#vpSub239').textContent=form.elements.subtitle.value};const draw=()=>{$('#names239').innerHTML=names.map((n,i)=>`<div class="row" style="margin-bottom:8px"><input aria-label="Gast ${i+1}" placeholder="Name des Gastes" data-name239="${i}" value="${escapeHtml(n)}"><button type="button" class="secondary" data-remove239="${i}" ${names.length===1?'disabled':''}>Entfernen</button></div>`).join('')+'<button type="button" class="secondary" id="add239">+ Weiteren Gast hinzufügen</button><p class="muted">Bei größeren Gruppen kann alternativ das Unternehmen begrüßt werden.</p>';$('#names239').querySelectorAll('[data-name239]').forEach(el=>el.oninput=()=>{names[Number(el.dataset.name239)]=el.value;update()});$('#names239').querySelectorAll('[data-remove239]').forEach(el=>el.onclick=()=>{names.splice(Number(el.dataset.remove239),1);draw();update()});$('#add239').onclick=()=>{names.push('');draw();update()}};form.addEventListener('input',update);form.addEventListener('change',update);draw();update()}
+
+function welcomeForm(w, initialType) {
+    if(!w && (!initialType || initialType==='Besuch')){visitForm239();return;}
+    if(!w && initialType && initialType!=='Besuch') {termForm237();return;}
     var _a, _b, _c, _d;
     const edit = !!w;
-    w = w || { type: 'Besuch', title: '', subtitle: 'Herzlich willkommen bei der WPS!', date: today, start: '09:00', end: '17:00', room: '', qr: '', enabled: true, showInDashboard: true, fullscreen: true };
+    w = w || { type: initialType || 'Besuch', title: '', subtitle: 'Herzlich willkommen bei der WPS!', date: today, start: '09:00', end: '17:00', room: '', qr: '', enabled: true, showInDashboard: true, fullscreen: true };
     const isVisit = w.type === 'Besuch';
     const agendaRows = (w.agenda || []).map(x => `<div class="agenda-edit-row"><input type="time" class="agenda-time-input" aria-label="Beginn des Programmpunkts" value="${escapeHtml(x.time || '')}"><input type="text" class="agenda-title-input" aria-label="Bezeichnung des Programmpunkts" placeholder="Bezeichnung des Programmpunkts" value="${escapeHtml(x.title || '')}"><button type="button" class="secondary agenda-remove">Entfernen</button></div>`).join('');
     modal(`<h2>${edit ? 'Termin bearbeiten' : 'Neuen Termin anlegen'}</h2><p class="muted">Zuerst die Termindaten eingeben, anschließend die gewünschte Anzeige auf dem Empfangsmonitor festlegen.</p><form novalidate><div class="fields wps-welcome-form">${displayFields213(w)}
@@ -1340,13 +1460,13 @@ function welcomeForm(w) {
     document.querySelector('[name="showInDashboard"]').onchange = updateSummary;
     updateSummary();
 }
-function contentForm(c) { var _a, _b, _c; const edit = !!c; c = c || { kind: 'text', title: '', subtitle: '', eyebrow: 'WPS Workplace Solutions', duration: data.settings.defaultDuration, enabled: true, media: '', qr: '' }; modal(`<h2>${edit ? 'Inhalt bearbeiten' : 'Neuer Inhalt'}</h2><form><div class="fields">${displayFields213(c)}<div class="field"><label>Art</label><select name="kind">${[['text', 'Textkarte'], ['image', 'Bild mit Text'], ['video', 'Video mit Text']].map(([v, t]) => `<option value="${v}" ${c.kind === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>${field('duration', 'Anzeigedauer (Sekunden)', c.duration, 'number', 'min="5" max="120" required')}<div class="field full"><label>Darstellung auf dem Empfangsmonitor</label><select name="displayMode"><option value="tile" ${c.displayMode !== 'fullscreen' ? 'selected' : ''}>Dashboard-Kachel</option><option value="fullscreen" ${c.displayMode === 'fullscreen' ? 'selected' : ''}>Vollbildbeitrag (im Wechsel mit Dashboard)</option></select><div class="muted">Vollbildbeiträge erscheinen zeitgesteuert zwischen Dashboard-Phasen. Aktive Terminbegrüßungen haben Vorrang.</div></div>${field('eyebrow', 'Rubrik / Kategorie', c.eyebrow)}<div class="field full"><label>Überschrift (Enter für manuellen Zeilenumbruch)</label><textarea name="title" rows="3" required>${escapeHtml(c.title)}</textarea><div class="muted">Umbrüche gelten für Kachel und Vollbildansicht.</div></div>${field('subtitle', 'Unterzeile', c.subtitle)}<div class="field full"><h3 style="margin:6px 0">Veranstaltungsinformationen (optional)</h3><p class="muted">Bei eingetragenem Veranstaltungsdatum wird der Beitrag nach diesem Tag automatisch deaktiviert, sofern die automatische Deaktivierung in Supabase eingerichtet ist.</p></div>${field('eventDate', 'Veranstaltungsdatum', c.eventDate || '', 'date')}${field('eventTime', 'Uhrzeit', c.eventTime || '', 'time')}${field('eventLocation', 'Veranstaltungsort', c.eventLocation || '')}<div class="field full"><label class="toggle"><input type="checkbox" name="showInTermList" ${c.showInTermList === true ? 'checked' : ''} style="width:auto"> Auch in der Terminliste anzeigen</label><div class="muted">Nur bei aktivem Inhalt mit Veranstaltungsdatum. Der Eintrag verschwindet nach dem angegebenen Beginn automatisch aus der Liste.</div></div><div class="field"><label class="toggle"><input type="checkbox" name="showEventDate" ${c.showEventDate !== false ? 'checked' : ''} style="width:auto"> Datum / Uhrzeit anzeigen</label></div><div class="field"><label class="toggle"><input type="checkbox" name="showEventLocation" ${c.showEventLocation !== false ? 'checked' : ''} style="width:auto"> Veranstaltungsort anzeigen</label></div>${field('media', 'Bild-/Video-URL (HTTPS)', c.media, 'url')}<div class="field full" id="imageLayoutFields"><label>Bildlayout</label><select name="imageLayout"><option value="side" ${(!c.imageLayout || c.imageLayout === 'side') ? 'selected' : ''}>Seitlicher Verlauf</option><option value="panel" ${c.imageLayout === 'panel' ? 'selected' : ''}>Transparentes Textpanel</option><option value="split" ${c.imageLayout === 'split' ? 'selected' : ''}>Geteiltes Layout</option><option value="bottom" ${c.imageLayout === 'bottom' ? 'selected' : ''}>Textleiste unten</option></select></div><div class="field full" id="imagePositionFields"><label>Bildausschnitt horizontal: <span id="posLabel">${Number((_a = c.imagePosition) !== null && _a !== void 0 ? _a : 50)} %</span></label><input type="range" name="imagePosition" min="0" max="100" value="${Number((_b = c.imagePosition) !== null && _b !== void 0 ? _b : 50)}"></div><div class="field full" id="imagePreviewField"><label>Bildvorschau</label><div class="image-edit-preview" id="imageEditPreview"><img alt="Bildvorschau"><div class="shade"></div><div class="copy"><span id="imagePreviewTitle"></span><small id="imagePreviewSubtitle"></small></div></div><div class="muted">Die Vorschau zeigt das gewählte Layout. Für die vollständige Darstellung die Bildschirmansicht öffnen.</div></div>${field('qr', 'Optionaler QR-Code-Link (HTTPS)', c.qr, 'url')}${field('qrLabel', 'Beschriftung des QR-Codes', (_c = c.qrLabel) !== null && _c !== void 0 ? _c : 'Mehr Infos')}<div class="field full"><label class="toggle"><input name="enabled" type="checkbox" ${c.enabled ? 'checked' : ''} style="width:auto"> Aktiv</label></div></div><div class="toolbar"><button type="submit">Speichern</button><button type="button" class="secondary" data-close>Abbrechen</button></div></form>`, f => { var _a; const displays = selected213(f); if(!displays.length){alert("Bitte mindestens ein Display auswählen.");return;} const obj = { displays, id: c.id || uid(), kind: f.get('kind'), title: String(f.get('title')).replace(/\r\n/g, '\n').trim(), subtitle: f.get('subtitle'), eventDate: f.get('eventDate') || '', eventTime: f.get('eventTime') || '', eventLocation: String(f.get('eventLocation') || '').trim(), showEventDate: f.has('showEventDate'), showEventLocation: f.has('showEventLocation'), showInTermList: f.has('showInTermList'), eyebrow: f.get('eyebrow'), displayMode: f.get('displayMode') || 'tile', qrLabel: String(f.get('qrLabel') || 'Mehr Infos').trim(), duration: Math.max(5, Math.min(120, Number(f.get('duration')) || 12)), media: f.get('media'), imageLayout: f.get('imageLayout') || 'side', imagePosition: Number((_a = f.get('imagePosition')) !== null && _a !== void 0 ? _a : 50), qr: f.get('qr'), enabled: f.has('enabled') }; if (obj.kind !== 'text' && !/^https:\/\//.test(obj.media))
+function contentForm(c) { var _a, _b, _c; const edit = !!c; c = c || { kind: 'text', title: '', subtitle: '', eyebrow: 'WPS Workplace Solutions', duration: data.settings.defaultDuration, enabled: true, media: '', qr: '' }; modal(`<h2>${edit ? 'Inhalt bearbeiten' : 'Neuer Inhalt'}</h2><form><div class="fields">${displayFields213(c)}<div class="field"><label>Art</label><select name="kind">${[['text', 'Textkarte'], ['image', 'Bild mit Text'], ['video', 'Video mit Text']].map(([v, t]) => `<option value="${v}" ${c.kind === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>${field('duration', 'Anzeigedauer (Sekunden)', c.duration, 'number', 'min="5" max="120" required')}<div class="field full"><label>Darstellung auf dem Empfangsmonitor</label><select name="displayMode"><option value="tile" ${c.displayMode !== 'fullscreen' ? 'selected' : ''}>Dashboard-Kachel</option><option value="fullscreen" ${c.displayMode === 'fullscreen' ? 'selected' : ''}>Vollbildbeitrag (im Wechsel mit Dashboard)</option></select><div class="muted">Vollbildbeiträge erscheinen zeitgesteuert zwischen Dashboard-Phasen. Aktive Terminbegrüßungen haben Vorrang.</div></div>${field('eyebrow', 'Rubrik / Kategorie', c.eyebrow)}<div class="field full"><label>Überschrift (Enter für manuellen Zeilenumbruch)</label><textarea name="title" rows="3" required>${escapeHtml(c.title)}</textarea><div class="muted">Umbrüche gelten für Kachel und Vollbildansicht.</div></div>${field('subtitle', 'Unterzeile', c.subtitle)}<div class="field full"><h3 style="margin:6px 0">Veranstaltungsinformationen (optional)</h3><p class="muted">Bei eingetragenem Veranstaltungsdatum wird der Beitrag nach diesem Tag automatisch deaktiviert, sofern die automatische Deaktivierung in Supabase eingerichtet ist.</p></div>${field('eventDate', 'Veranstaltungsdatum', c.eventDate || '', 'date')}${field('eventTime', 'Uhrzeit', c.eventTime || '', 'time')}${field('eventLocation', 'Veranstaltungsort', c.eventLocation || '')}<div class="field full"><label class="toggle"><input type="checkbox" name="showInTermList" ${c.showInTermList === true ? 'checked' : ''} style="width:auto"> Auch in der Terminliste anzeigen</label><div class="muted">Nur bei aktivem Inhalt mit Veranstaltungsdatum. Der Eintrag verschwindet nach dem angegebenen Beginn automatisch aus der Liste.</div></div><div class="field"><label class="toggle"><input type="checkbox" name="showEventDate" ${c.showEventDate !== false ? 'checked' : ''} style="width:auto"> Datum / Uhrzeit anzeigen</label></div><div class="field"><label class="toggle"><input type="checkbox" name="showEventLocation" ${c.showEventLocation !== false ? 'checked' : ''} style="width:auto"> Veranstaltungsort anzeigen</label></div>${field('media', 'Bild-/Video-URL (HTTPS)', c.media, 'url')}<div class="field full"><label>Bild aus der Bildbibliothek übernehmen (optional)</label><select id="contentLibrary236"><option value="">Bild auswählen …</option></select></div><div class="field full" id="imageLayoutFields"><label>Bildlayout</label><select name="imageLayout"><option value="side" ${(!c.imageLayout || c.imageLayout === 'side') ? 'selected' : ''}>Seitlicher Verlauf</option><option value="panel" ${c.imageLayout === 'panel' ? 'selected' : ''}>Transparentes Textpanel</option><option value="split" ${c.imageLayout === 'split' ? 'selected' : ''}>Geteiltes Layout</option><option value="bottom" ${c.imageLayout === 'bottom' ? 'selected' : ''}>Textleiste unten</option></select></div><div class="field full" id="imagePositionFields"><label>Bildausschnitt horizontal: <span id="posLabel">${Number((_a = c.imagePosition) !== null && _a !== void 0 ? _a : 50)} %</span></label><input type="range" name="imagePosition" min="0" max="100" value="${Number((_b = c.imagePosition) !== null && _b !== void 0 ? _b : 50)}"></div><div class="field full" id="imagePreviewField"><label>Bildvorschau</label><div class="image-edit-preview" id="imageEditPreview"><img alt="Bildvorschau"><div class="shade"></div><div class="copy"><span id="imagePreviewTitle"></span><small id="imagePreviewSubtitle"></small></div></div><div class="muted">Die Vorschau zeigt das gewählte Layout. Für die vollständige Darstellung die Bildschirmansicht öffnen.</div></div>${field('qr', 'Optionaler QR-Code-Link (HTTPS)', c.qr, 'url')}${field('qrLabel', 'Beschriftung des QR-Codes', (_c = c.qrLabel) !== null && _c !== void 0 ? _c : 'Mehr Infos')}<div class="field full"><label class="toggle"><input name="enabled" type="checkbox" ${c.enabled ? 'checked' : ''} style="width:auto"> Aktiv</label></div></div><div class="toolbar"><button type="submit">Speichern</button><button type="button" class="secondary" data-close>Abbrechen</button></div></form>`, f => { var _a; const displays = selected213(f); if(!displays.length){alert("Bitte mindestens ein Display auswählen.");return;} const obj = { displays, id: c.id || uid(), kind: f.get('kind'), title: String(f.get('title')).replace(/\r\n/g, '\n').trim(), subtitle: f.get('subtitle'), eventDate: f.get('eventDate') || '', eventTime: f.get('eventTime') || '', eventLocation: String(f.get('eventLocation') || '').trim(), showEventDate: f.has('showEventDate'), showEventLocation: f.has('showEventLocation'), showInTermList: f.has('showInTermList'), eyebrow: f.get('eyebrow'), displayMode: f.get('displayMode') || 'tile', qrLabel: String(f.get('qrLabel') || 'Mehr Infos').trim(), duration: Math.max(5, Math.min(120, Number(f.get('duration')) || 12)), media: f.get('media'), imageLayout: f.get('imageLayout') || 'side', imagePosition: Number((_a = f.get('imagePosition')) !== null && _a !== void 0 ? _a : 50), qr: f.get('qr'), enabled: f.has('enabled') }; if (obj.kind !== 'text' && !/^https:\/\//.test(obj.media))
     return alert('Für Bilder und Videos ist eine HTTPS-Adresse erforderlich'); if (edit)
     data.contents = data.contents.map(x => x.id === c.id ? obj : x);
 else
     data.contents.push(obj); save(); closeModal(); toast('Inhalt gespeichert'); }); const form = $('#modalContent form'); const updateImagePreview = () => { const isImage = form.elements.kind.value === 'image'; ['imageLayoutFields', 'imagePositionFields', 'imagePreviewField'].forEach(id => $('#' + id).classList.toggle('hidden', !isImage)); if (!isImage)
     return; const box = $('#imageEditPreview'); box.className = 'image-edit-preview preview-' + form.elements.imageLayout.value; const img = box.querySelector('img'); const url = form.elements.media.value; img.style.display = /^https:\/\//.test(url) ? 'block' : 'none'; if (img.style.display === 'block' && img.src !== url)
-    img.src = url; img.style.objectPosition = form.elements.imagePosition.value + '% center'; $('#posLabel').textContent = form.elements.imagePosition.value + ' %'; $('#imagePreviewTitle').textContent = form.elements.title.value || 'Ihre Überschrift'; $('#imagePreviewSubtitle').textContent = form.elements.subtitle.value || ''; }; form.addEventListener('input', updateImagePreview); form.addEventListener('change', updateImagePreview); updateImagePreview(); }
+    img.src = url; img.style.objectPosition = form.elements.imagePosition.value + '% center'; $('#posLabel').textContent = form.elements.imagePosition.value + ' %'; $('#imagePreviewTitle').textContent = form.elements.title.value || 'Ihre Überschrift'; $('#imagePreviewSubtitle').textContent = form.elements.subtitle.value || ''; }; form.addEventListener('input', updateImagePreview); form.addEventListener('change', updateImagePreview); updateImagePreview(); const libSelect=$('#contentLibrary236'); const syncLibraryVisibility=()=>{libSelect.closest('.field').hidden=form.elements.kind.value!=='image';}; form.elements.kind.addEventListener('change',syncLibraryVisibility);syncLibraryVisibility(); api('app_state?select=data&id=eq.image_library').then(rows=>{if(!libSelect.isConnected)return;const items=rows.length&&rows[0].data&&Array.isArray(rows[0].data.items)?rows[0].data.items:[];items.filter(x=>x.enabled&&/^https:\/\//.test(x.url)).forEach(x=>{const opt=document.createElement('option');opt.value=x.url;opt.textContent=x.name;libSelect.appendChild(opt);});}).catch(()=>{if(libSelect.isConnected){libSelect.options[0].textContent='Bildbibliothek nicht verfügbar';}});libSelect.onchange=()=>{if(libSelect.value){form.elements.media.value=libSelect.value;updateImagePreview();}}; }
 ;
 function railwayClock() { const ticks = Array.from({ length: 60 }, (_, i) => `<line x1="80" y1="${i % 5 === 0 ? 12 : 9}" x2="80" y2="${i % 5 === 0 ? 29 : 17}" stroke="currentColor" stroke-width="${i % 5 === 0 ? 3.2 : 1.4}" transform="rotate(${i * 6} 80 80)"/>`).join(''); return `<div class="rail-clock" aria-label="Analoge Uhr"><svg viewBox="0 0 160 160" role="img" aria-label="Uhrzeit">${ticks}<g class="hour" id="railHour"><line x1="80" y1="87" x2="80" y2="47" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></g><g class="minute" id="railMinute"><line x1="80" y1="89" x2="80" y2="28" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></g><g class="second" id="railSecond"><line x1="80" y1="91" x2="80" y2="23" stroke="#f13e48" stroke-width="2.8"/><circle cx="80" cy="23" r="6" fill="#f13e48"/></g><circle cx="80" cy="80" r="3" fill="currentColor"/></svg></div>`; }
 function updateRailwayClock() { const d = wpsBerlinNow(), seconds = d.getSeconds() + d.getMilliseconds() / 1000; const angle = Math.min(seconds / 58.5, 1) * 360; const h = $('#railHour'), m = $('#railMinute'), s = $('#railSecond'); if (h)
@@ -1385,7 +1505,7 @@ async function updateWeather() { var _a, _b, _c, _d, _e, _f; if (data.settings.w
     const j = await response.json();
     weatherData = { temp: Math.round(j.current.temperature_2m), code: j.current.weather_code, isDay: j.current.is_day, feels: Math.round(j.current.apparent_temperature), wind: Math.round(j.current.wind_speed_10m), rain: (_b = (_a = j.daily) === null || _a === void 0 ? void 0 : _a.precipitation_probability_max) === null || _b === void 0 ? void 0 : _b[0], high: Math.round((_d = (_c = j.daily) === null || _c === void 0 ? void 0 : _c.temperature_2m_max) === null || _d === void 0 ? void 0 : _d[0]), low: Math.round((_f = (_e = j.daily) === null || _e === void 0 ? void 0 : _e.temperature_2m_min) === null || _f === void 0 ? void 0 : _f[0]) };
     weatherUpdated = Date.now();
-    if (document.body.classList.contains('display-mode') && data.settings.layout === 'tiles' && !data.welcomes.some(w => eligible(w)) && !(data.override && data.override.until > wpsAuthoritativeEpoch()) && !tilePhase().fullscreen)
+    if (document.body.classList.contains('display-mode') && data.settings.layout === 'tiles' && !visibleWelcomes239().some(w => eligible(w)) && !(data.override && data.override.until > wpsAuthoritativeEpoch()) && !tilePhase().fullscreen)
         renderScreen(false);
 }
 catch (e) {
@@ -1567,6 +1687,7 @@ const locationSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 function editorialMetadata(c) { let rows = []; if (c.showEventDate !== false && c.eventDate) {
     const date = new Date(c.eventDate + 'T12:00:00');
     let label = isNaN(date) ? c.eventDate : date.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+    if(c.firstDate && c.firstDate!==c.eventDate) label=formatDate(c.firstDate)+' – '+formatDate(c.eventDate);
     if (c.eventTime)
         label += ' · ' + c.eventTime + ' Uhr';
     rows.push('<div class="editorial-meta-row">' + calendarSvg + '<span>' + escapeHtml(label) + '</span></div>');
@@ -1600,7 +1721,7 @@ function tick() {
     var _a;
     const now = wpsBerlinNow();
     const isOverride = false;
-    const welcomes = data.welcomes.filter(w => eligible(w, now));
+    const welcomes = visibleWelcomes239().filter(w => eligible(w, now));
     const permanent = !isOverride ? permanentAgenda(now) : null;
     const tiles = data.settings.layout === 'tiles' && !isOverride && !welcomes.length && !permanent;
     const phase = tiles ? tilePhase() : null;
@@ -1669,7 +1790,7 @@ function renderScreen(reset) {
     var _a, _b, _c, _d, _e, _f, _g, _h, _j;
     const now = wpsBerlinNow();
     const isOverride = false;
-    const activeWelcomes = data.welcomes.filter(w => eligible(w, now));
+    const activeWelcomes = visibleWelcomes239().filter(w => eligible(w, now));
     const permanent = !isOverride ? permanentAgenda(now) : null;
     const tiles = data.settings.layout === 'tiles' && !isOverride && !activeWelcomes.length && !permanent;
     const phase = permanent ? { fullscreen: true, item: permanent, key: 'permanent-' + permanent.id } : tiles ? tilePhase() : null;
@@ -1724,11 +1845,12 @@ function renderScreen(reset) {
         lastRenderedWelcomeId = null;
         currentItem = c;
         started = Date.now();
-        const url = c.media && /^https:\/\//.test(c.media) ? c.media : '';
+        const url = c.media && (/^https:\/\//.test(c.media)||c.media===fallback233) ? c.media : '';
         const pos = Math.max(0, Math.min(100, Number((_e = c.imagePosition) !== null && _e !== void 0 ? _e : 50)));
         const photo = url ? (c.kind === 'video' ? `<video id="activeVideo" src="${escapeHtml(url)}" autoplay muted playsinline preload="auto"></video>` : `<img src="${escapeHtml(url)}" alt="" style="object-position:${pos}% center">`) : '<div class="editorial-no-image"></div>';
         const qr = c.qr && /^https:\/\//.test(c.qr) ? `<div class="editorial-qr"><span>${escapeHtml(c.qrLabel || 'Mehr Infos')}</span><img alt="QR-Code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(c.qr)}"></div>` : '';
         swapScreen(`<div class="screen editorial-full"><div class="editorial-wrap"><section class="editorial-left"><div class="editorial-top"><img class="editorial-logo" src="assets/logo-light.svg" alt="WPS">${data.settings.showClock ? railwayClock() : ''}</div><div class="editorial-main"><div class="editorial-eyebrow">${escapeHtml(c.eyebrow || 'WPS Workplace Solutions')}</div><div class="editorial-title" id="editorialFitTitle">${escapeHtml(c.title || '').replace(/\n/g, '<br>')}</div><div class="editorial-subtitle">${escapeHtml(c.subtitle || '')}</div>${editorialMetadata(c)}</div><div class="editorial-bottom"><div class="editorial-footer">WPS – Workplace Solutions GmbH</div>${qr}</div></section><div class="editorial-right">${photo}</div></div></div>`, 'editorial-' + c.id);
+        const termPhoto=document.querySelector('.editorial-right img');if(termPhoto&&c.firstDate)termPhoto.onerror=()=>{termPhoto.onerror=null;termPhoto.src=fallback233};
         updateRailwayClock();
         requestAnimationFrame(fitEditorialTitle);
         (_f = document.fonts) === null || _f === void 0 ? void 0 : _f.ready.then(fitEditorialTitle);
@@ -1754,7 +1876,7 @@ function renderScreen(reset) {
     const imageLayout = c.kind !== 'video' && media ? 'image-' + (c.imageLayout || 'side') : '';
     const isWelcome = c.kind === 'welcome';
     const qr = c.qr && /^https:\/\//.test(c.qr) ? `<div class="screen-qr"><span class="tile-qr-label">${escapeHtml(c.qrLabel || 'Mehr Infos')}</span><img alt="QR-Code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(c.qr)}"></div>` : '';
-    swapScreen(`<div class="screen screen-fade ${theme} ${dashboard ? 'dash' : ''} ${imageLayout} ${isWelcome ? 'welcome-clean' : ''} ${isWelcome && c.welcomeType === 'Besuch' ? 'welcome-visit' : ''}">${mediaHtml}${mediaHtml ? '<div class="media-shade"></div>' : ''}<div class="screen-inner"><div class="screen-top"><img class="screen-logo" src="${logo}" alt="WPS">${data.settings.showClock ? railwayClock() : ''}</div><div class="screen-body"><div class="screen-content"><div class="eyebrow">${escapeHtml(isWelcome ? (c.welcomeType === 'Besuch' ? 'WIR BEGRÜSSEN' : (c.welcomeType || c.eyebrow || 'VERANSTALTUNG')) : (c.eyebrow || 'WPS Workplace Solutions'))}</div><div class="screen-title" ${tileFullscreen ? 'id="fullContentFitTitle"' : isWelcome ? 'id="eventFitTitle"' : ''}>${escapeHtml(c.title).replace(/\n/g, '<br>')}</div><div class="screen-subtitle">${escapeHtml(isWelcome ? 'Herzlich Willkommen bei der WPS!' : (c.subtitle || ''))}</div>${isWelcome && c.room ? `<div class="event-room">Raum: ${escapeHtml(c.room)}</div>` : ''}</div>${dashboard ? `<div class="dash-panel"><h3>Bei WPS demnächst</h3>${events.length ? events.map(w => `<div class="dash-event">${escapeHtml(w.title)}<small>${formatDate(w.date)} · ${escapeHtml(w.start)} Uhr</small></div>`).join('') : '<div class="dash-event">Herzlich willkommen!</div>'}</div>` : ''}</div><div class="screen-bottom"><span>WPS – Workplace Solutions GmbH</span><span>${now.toLocaleDateString('de-DE', { day: '2-digit', month: 'long', year: 'numeric' })}</span></div></div>${qr}<div class="progress"><div id="progressBar" style="width:0"></div></div></div>`, 'standard-' + c.id);
+    swapScreen(`<div class="screen screen-fade ${theme} ${dashboard ? 'dash' : ''} ${imageLayout} ${isWelcome ? 'welcome-clean' : ''} ${isWelcome && c.welcomeType === 'Besuch' ? 'welcome-visit' : ''}">${mediaHtml}${mediaHtml ? '<div class="media-shade"></div>' : ''}<div class="screen-inner"><div class="screen-top"><img class="screen-logo" src="${logo}" alt="WPS">${data.settings.showClock ? railwayClock() : ''}</div><div class="screen-body"><div class="screen-content"><div class="eyebrow">${escapeHtml(isWelcome ? (c.welcomeType === 'Besuch' ? c.eyebrow : (c.welcomeType || c.eyebrow || 'VERANSTALTUNG')) : (c.eyebrow || 'WPS Workplace Solutions'))}</div><div class="screen-title" ${tileFullscreen ? 'id="fullContentFitTitle"' : isWelcome ? 'id="eventFitTitle"' : ''}>${escapeHtml(c.title).replace(/\n/g, '<br>')}</div><div class="screen-subtitle">${escapeHtml(isWelcome ? (c.welcomeType === 'Besuch' ? (c.subtitle != null ? c.subtitle : 'Herzlich willkommen bei der WPS!') : 'Herzlich Willkommen bei der WPS!') : (c.subtitle || ''))}</div>${isWelcome && c.room ? `<div class="event-room">Raum: ${escapeHtml(c.room)}</div>` : ''}</div>${dashboard ? `<div class="dash-panel"><h3>Bei WPS demnächst</h3>${events.length ? events.map(w => `<div class="dash-event">${escapeHtml(w.title)}<small>${formatDate(w.date)} · ${escapeHtml(w.start)} Uhr</small></div>`).join('') : '<div class="dash-event">Herzlich willkommen!</div>'}</div>` : ''}</div><div class="screen-bottom"><span>WPS – Workplace Solutions GmbH</span><span>${now.toLocaleDateString('de-DE', { day: '2-digit', month: 'long', year: 'numeric' })}</span></div></div>${qr}<div class="progress"><div id="progressBar" style="width:0"></div></div></div>`, 'standard-' + c.id);
     updateRailwayClock();
     if (isWelcome) {
         requestAnimationFrame(fitEventTitle);
@@ -1784,7 +1906,7 @@ function fitEventTitle() {
     const max = portrait ? window.innerWidth * (isVisit ? .081 : .065) : isVisit ? Math.min(88 * viewportScale, window.innerWidth * .046) : Math.min(66 * viewportScale, window.innerWidth * .0345);
     const min = Math.max(24 * viewportScale, 18);
     const title = (el.textContent || '').trim();
-    const manualLines = title.split(/\r?\n/).length;
+    const manualLines = Math.max(title.split(/\r?\n/).length,el.querySelectorAll('br').length+1);
     const maxLines = Math.max(4, Math.min(8, manualLines + 2));
     // Prefer readable word wrapping and moderate sizes for long titles.
     const preferred = isVisit ? (title.length > 125 ? 50 : title.length > 90 ? 58 : title.length > 65 ? 68 : 88) : (title.length > 125 ? 42 : title.length > 90 ? 48 : title.length > 65 ? 55 : 66);
@@ -1814,5 +1936,5 @@ window.addEventListener('resize', () => { if (document.getElementById('eventFitT
     fitEventTitle(); });
 try { window.wpsDiag('Skript vollständig eingelesen'); var startup = startApp(); if(startup && typeof startup.catch==='function') startup.catch(function(e){window.wpsDiag('START-FEHLER: '+(e&&e.stack||e))}); } catch(e){window.wpsDiag('START-FEHLER: '+(e&&e.stack||e))}
 setInterval(() => { if (session && !document.body.classList.contains('display-mode') && !document.querySelector('#modal.open'))
-    refresh(); }, 60000);
+    readCentral2310().then(()=>refresh()).catch(e=>console.warn('Testdaten:',e)); }, 60000);
 </script></body></html>
